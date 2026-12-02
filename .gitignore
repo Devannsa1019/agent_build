@@ -1,0 +1,11 @@
+# Python
+.venv/
+__pycache__/
+*.pyc
+
+# Run logs: local by default. They copy the rows the model saw and include the
+# CSV's absolute path. Run the agent to create your own.
+runs/
+
+# Exported documents
+*.pdf

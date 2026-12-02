@@ -1,0 +1,1501 @@
+order_id,order_date,customer_id,region,category,product,quantity,unit_price,discount,status
+O100634,2024-07-01,C0023,West,Outdoor,Backpack,1,59.00,0.20,refunded
+O100356,2024-07-02,C0092,West,Office,Notebook,1,4.50,,completed
+O100764,2024-07-02,C0111,East,Electronics,Webcam,1,64.00,0.20,completed
+O100319,2024-07-03,C0044,East,Electronics,Headphones,2,89.00,0.20,completed
+O100579,2024-07-03,C0017,West,Electronics,Monitor,1,219.00,,completed
+O100647,2024-07-03,C0244,West,Outdoor,Backpack,2,59.00,0.15,refunded
+O101353,2024-07-03,C0005,North,Electronics,Keyboard,1,49.50,0.05,completed
+O101042,2024-07-04,C0099, South,Outdoor,Water Bottle,1,18.00,,completed
+O101104,2024-07-04,C0237,EAST,Outdoor,Backpack,1,59.00,0.15,completed
+O101323,2024-07-04,C0268,West,Home,Blender,2,79.00,0.10,completed
+O100593,2024-07-06,C0239,East,Electronics,Keyboard,1,49.50,0.15,completed
+O100756,2024-07-06,C0295,NORTH,Home,Kettle,1,42.50,0.10,completed
+O100243,2024-07-08,C0291,North,Home,Lamp,1,34.00,0.10,completed
+O100983,2024-07-09,C0148,South,Electronics,Webcam,1,64.00,0.20,completed
+O100459,2024-07-10,C0123,south,Electronics,Webcam,5,64.00,,completed
+O101359,2024-07-10,C0026,SOUTH,Office,Desk Organizer,5,27.00,0.20,completed
+O100038,2024-07-12,C0091, East,Home,Lamp,1,34.00,,completed
+O100096,2024-07-12,C0242,South,Office,Notebook,2,4.50,0.10,completed
+O100157,2024-07-12,C0054,North,Home,Blender,2,79.00,0.05,completed
+O100283,2024-07-12,C0244,North,Electronics,Monitor,2,219.00,0.15,completed
+O101110,2024-07-12,C0154,West,Outdoor,Backpack,2,59.00,0.20,completed
+O101170,2024-07-12,C0100,West,Home,Lamp,1,34.00,0.10,completed
+O101443,2024-07-12,C0127, South,Outdoor,Backpack,2,59.00,0.05,completed
+O100060,2024-07-13,C0269,North,Outdoor,Water Bottle,1,18.00,,completed
+O100194,2024-07-13,C0128,west,Home,Kettle,1,42.50,,completed
+O100238,2024-07-13,C0199,East,Outdoor,Backpack,1,59.00,0.05,completed
+O100815,2024-07-13,C0208,North,Outdoor,Water Bottle,1,18.00,0.20,refunded
+O101298,2024-07-13,C0212,East ,Home,Kettle,2,42.50,0.15,completed
+O100169,2024-07-14,C0100,west,Home,Lamp,2,34.00,,completed
+O100303,2024-07-14,C0009,North,Office,Pen Set,1,12.00,0.20,completed
+O100543,2024-07-14,C0162, West,Electronics,Webcam,1,64.00,0.10,completed
+O100577,2024-07-14,C0017,South,Office,Pen Set,2,12.00,0.20,completed
+O100677,2024-07-14,C0004,East,Electronics,Monitor,2,219.00,0.15,completed
+O100043,2024-07-15,C0017,East,Home,Kettle,1,42.50,0.10,completed
+O100175,2024-07-16,C0263,East,Office,Notebook,1,4.50,,completed
+O100301,2024-07-16,C0184,West,Office,Desk Organizer,1,27.00,,completed
+O101105,2024-07-16,C0152,NORTH,Outdoor,Water Bottle,5,18.00,,completed
+O101390,2024-07-16,C0169,East,Outdoor,Water Bottle,1,18.00,,completed
+O101402,2024-07-16,C0027,West,Outdoor,Water Bottle,1,18.00,,completed
+O100405,2024-07-17,C0017,North,Office,Desk Organizer,3,27.00,,completed
+O100702,2024-07-17,C0022,North,Electronics,Keyboard,1,49.50,,completed
+O100470,2024-07-18,C0060,east,Electronics,Keyboard,1,49.50,0.15,completed
+O100707,2024-07-18,C0088,North,Office,Pen Set,1,12.00,0.20,completed
+O100820,2024-07-19,C0145,North,Outdoor,Backpack,4,59.00,0.20,completed
+O101183,2024-07-19,C0270,East,Home,Lamp,4,34.00,,completed
+O100714,2024-07-20,C0028,South,Office,Desk Organizer,2,27.00,,completed
+O101299,2024-07-20,C0132,South,Office,Notebook,1,4.50,0.20,completed
+O100170,2024-07-21,C0120, East,Office,Pen Set,1,12.00,,completed
+O100769,2024-07-21,C0079,West,Outdoor,Backpack,3,59.00,0.20,completed
+O100908,2024-07-21,C0154,North,Office,Pen Set,1,12.00,0.05,completed
+O100162,2024-07-22,C0174, East,Electronics,Keyboard,1,49.50,0.05,completed
+O100426,2024-07-22,C0091,East,Office,Pen Set,3,12.00,,completed
+O100961,2024-07-22,C0060,East,Outdoor,Tent,3,189.00,0.15,completed
+O100978,2024-07-22,C0147,EAST,Electronics,Monitor,4,219.00,,completed
+O100612,2024-07-23,C0104,East,Home,Lamp,1,34.00,0.15,completed
+O101338,2024-07-23,C0262,North,Home,Kettle,2,42.50,0.15,completed
+O101459,2024-07-23,C0017,East,Outdoor,Backpack,4,59.00,,completed
+O100008,2024-07-24,C0281,South,Outdoor,Backpack,1,59.00,0.15,completed
+O100744,2024-07-24,C0111,North,Home,Lamp,1,34.00,,completed
+O100835,2024-07-24,C0280,West ,Office,Notebook,1,4.50,,completed
+O100079,2024-07-25,C0292,North,Electronics,Keyboard,1,49.50,,completed
+O100946,2024-07-25,C0248,East ,Outdoor,Water Bottle,2,18.00,0.20,refunded
+O100245,2024-07-26,C0091,north,Outdoor,Backpack,1,59.00,0.15,completed
+O100558,2024-07-26,C0203,East ,Outdoor,Water Bottle,1,18.00,0.10,cancelled
+O100767,2024-07-26,C0229,South,Office,Notebook,1,4.50,0.05,completed
+O100926,2024-07-26,C0173,North,Outdoor,Water Bottle,2,18.00,0.15,completed
+O100944,2024-07-26,C0288,West,Office,Notebook,1,4.50,0.20,cancelled
+O101022,2024-07-26,C0100,East,Outdoor,Backpack,4,59.00,,cancelled
+O101055,2024-07-26,C0193,North,Office,Pen Set,4,12.00,0.10,completed
+O101311,2024-07-26,C0083,NORTH,Home,Kettle,1,42.50,0.05,completed
+O100109,2024-07-27,C0254,west,Electronics,Headphones,3,89.00,0.10,completed
+O101380,2024-07-27,C0166,East,Home,Kettle,1,42.50,0.20,completed
+O100620,2024-07-28,C0041,North,Office,Notebook,1,4.50,,completed
+O100958,2024-07-28,C0072,east,Home,Blender,1,79.00,,cancelled
+O101377,2024-07-28,C0194, North,Electronics,Keyboard,1,49.50,,cancelled
+O101415,2024-07-28,C0123,East,Outdoor,Tent,1,189.00,0.20,completed
+O101479,2024-07-28,C0118,East,Outdoor,Backpack,1,59.00,,completed
+O100025,2024-07-29,C0067,North,Electronics,Keyboard,2,49.50,0.10,completed
+O100485,2024-07-29,C0068,South ,Outdoor,Water Bottle,1,18.00,0.10,completed
+O101198,2024-07-29,C0208,South,Home,Kettle,4,42.50,0.05,completed
+O100209,2024-07-31,C0007,west,Home,Lamp,1,34.00,,cancelled
+O100418,2024-07-31,C0157,West,Electronics,Webcam,2,64.00,,completed
+O100440,2024-07-31,C0130,South,Electronics,Webcam,2,64.00,,completed
+O100679,2024-07-31,C0168,East,Office,Desk Organizer,2,27.00,0.05,completed
+O100726,2024-08-01,C0064,South,Office,Notebook,2,4.50,0.10,completed
+O101039,2024-08-01,C0281,North,Office,Desk Organizer,1,27.00,0.20,completed
+O100481,2024-08-02,C0079,East,Home,Kettle,1,42.50,0.05,completed
+O100863,2024-08-02,C0293,North,Outdoor,Backpack,2,59.00,0.10,completed
+O101395,2024-08-03,C0116,East,Outdoor,Tent,1,189.00,0.05,cancelled
+O101413,2024-08-04,C0091,South,Office,Pen Set,1,12.00,,completed
+O100495,2024-08-05,C0126,East,Home,Kettle,1,42.50,0.05,completed
+O100532,2024-08-05,C0056,EAST,Electronics,Webcam,1,64.00,,completed
+O100573,2024-08-05,C0179,North,Office,Notebook,2,4.50,,completed
+O101477,2024-08-05,C0101,North,Home,Kettle,1,42.50,,cancelled
+O100346,2024-08-06,C0074,East,Office,Notebook,2,4.50,0.15,completed
+O100206,2024-08-07,C0042,South,Office,Notebook,1,4.50,0.15,completed
+O101294,2024-08-07,C0005,South,Home,Kettle,5,42.50,0.05,completed
+O100368,2024-08-08,C0138, East,Office,Desk Organizer,3,27.00,0.20,completed
+O100550,2024-08-08,C0172,North,Electronics,Webcam,1,64.00,,completed
+O100643,2024-08-08,C0173,West,Outdoor,Water Bottle,1,18.00,0.15,completed
+O100671,2024-08-08,C0294,East,Office,Pen Set,1,12.00,0.20,completed
+O101370,2024-08-08,C0072,south,Outdoor,Water Bottle,1,18.00,,completed
+O100415,2024-08-09,C0064,West,Home,Lamp,1,34.00,0.10,completed
+O101008,2024-08-09,C0186,west,Electronics,Headphones,2,89.00,,completed
+O100399,2024-08-10,C0151,South,Electronics,Webcam,1,64.00,0.05,completed
+O100487,2024-08-10,C0268,West,Office,Notebook,3,4.50,,completed
+O100553,2024-08-10,C0089,north,Home,Blender,2,79.00,,completed
+O101015,2024-08-10,C0055,West,Outdoor,Water Bottle,2,18.00,0.15,completed
+O101040,2024-08-10,C0259,North,Electronics,Monitor,1,219.00,0.05,completed
+O101109,2024-08-10,C0042,North,Outdoor,Backpack,1,59.00,0.05,completed
+O101196,2024-08-10,C0088,North,Home,Kettle,1,42.50,,cancelled
+O101290,2024-08-10,C0010,West,Electronics,Monitor,3,219.00,0.10,completed
+O100108,2024-08-11,C0183,north,Office,Notebook,3,4.50,0.05,completed
+O101372,2024-08-11,C0198,East ,Home,Blender,1,79.00,,completed
+O101454,2024-08-11,C0123,South,Home,Kettle,2,42.50,0.20,completed
+O100698,2024-08-12,C0074,South,Electronics,Webcam,3,64.00,,completed
+O100129,2024-08-13,C0203,East,Home,Blender,2,79.00,,refunded
+O100256,2024-08-13,C0260,East,Office,Notebook,5,4.50,0.15,completed
+O100912,2024-08-13,C0013,East,Electronics,Monitor,2,219.00,,completed
+O101124,2024-08-13,C0275,South,Office,Pen Set,1,12.00,,completed
+O100613,2024-08-14,C0233,North,Electronics,Keyboard,3,49.50,,refunded
+O100792,2024-08-14,C0123,South,Outdoor,Tent,1,189.00,0.20,completed
+O100416,2024-08-15,C0278, East,Outdoor,Water Bottle,1,18.00,0.10,completed
+O100790,2024-08-15,C0291,East,Outdoor,Tent,2,189.00,0.10,completed
+O100891,2024-08-15,C0030,East,Home,Lamp,2,34.00,0.05,completed
+O101137,2024-08-16,C0273,South,Home,Lamp,1,34.00,0.15,completed
+O100215,2024-08-17,C0239,WEST,Electronics,Keyboard,1,49.50,0.20,cancelled
+O100299,2024-08-18,C0110,North,Home,Blender,3,79.00,0.10,completed
+O100705,2024-08-18,C0189,East,Electronics,Headphones,3,89.00,0.10,completed
+O100809,2024-08-18,C0290,West,Outdoor,Water Bottle,3,18.00,,completed
+O100776,2024-08-19,C0257,North,Electronics,Headphones,1,89.00,,completed
+O101208,2024-08-19,C0135,South,Home,Lamp,1,34.00,,completed
+O101322,2024-08-19,C0041,East,Office,Pen Set,1,12.00,0.05,completed
+O100994,2024-08-20,C0291,West,Outdoor,Tent,4,189.00,0.15,completed
+O101460,2024-08-20,C0258, East,Home,Kettle,1,42.50,,completed
+O100642,2024-08-21,C0167,North,Electronics,Webcam,1,64.00,,completed
+O101002,2024-08-21,C0069,North,Outdoor,Water Bottle,1,18.00,0.20,completed
+O101229,2024-08-21,C0030,West,Office,Desk Organizer,3,27.00,0.20,completed
+O101427,2024-08-21,C0068,West,Home,Lamp,1,34.00,,cancelled
+O100708,2024-08-22,C0281,North,Electronics,Monitor,1,219.00,0.10,refunded
+O101444,2024-08-22,C0018,South,Outdoor,Water Bottle,1,18.00,0.05,completed
+O100386,2024-08-24,C0167,west,Electronics,Keyboard,1,49.50,0.15,completed
+O101121,2024-08-24,C0238,East,Electronics,Headphones,2,89.00,,completed
+O100240,2024-08-25,C0178,North,Outdoor,Tent,4,189.00,,completed
+O100501,2024-08-25,C0022,North,Office,Desk Organizer,2,27.00,0.20,completed
+O100571,2024-08-25,C0119,north,Home,Kettle,1,42.50,,refunded
+O101020,2024-08-25,C0174,East,Electronics,Keyboard,1,49.50,0.20,completed
+O100075,2024-08-26,C0008,South,Home,Blender,1,79.00,0.15,completed
+O100402,2024-08-26,C0237,West,Outdoor,Backpack,5,59.00,0.10,completed
+O100955,2024-08-26,C0147,East,Office,Pen Set,2,12.00,0.20,completed
+O100192,2024-08-27,C0025,North,Office,Desk Organizer,1,27.00,0.20,completed
+O100875,2024-08-27,C0042,East,Electronics,Keyboard,1,49.50,,completed
+O100906,2024-08-27,C0051,South,Office,Notebook,1,4.50,,completed
+O101116,2024-08-27,C0211,West,Office,Desk Organizer,3,27.00,0.10,completed
+O101163,2024-08-27,C0225,North,Home,Lamp,1,34.00,0.05,completed
+O101312,2024-08-27,C0042,West,Home,Kettle,1,42.50,,completed
+O100350,2024-08-28,C0276,North,Office,Desk Organizer,1,27.00,0.10,completed
+O100436,2024-08-28,C0105,East,Home,Lamp,1,34.00,,completed
+O100442,2024-08-28,C0017,north,Outdoor,Backpack,2,59.00,,completed
+O100347,2024-08-29,C0044,West,Outdoor,Backpack,1,59.00,0.10,completed
+O100548,2024-08-29,C0062, North,Outdoor,Backpack,1,59.00,,completed
+O101363,2024-08-29,C0084,North,Electronics,Webcam,2,64.00,0.20,completed
+O101394,2024-08-29,C0008,south,Electronics,Headphones,2,89.00,,refunded
+O100589,2024-08-30,C0188,North,Outdoor,Backpack,1,59.00,,completed
+O100751,2024-08-30,C0062,East,Office,Pen Set,1,12.00,,refunded
+O100778,2024-08-30,C0254,North,Outdoor,Water Bottle,1,18.00,0.20,completed
+O101357,2024-08-30,C0038, East,Outdoor,Backpack,3,59.00,0.05,completed
+O100176,2024-08-31,C0088,west,Office,Desk Organizer,1,27.00,0.20,completed
+O100217,2024-08-31,C0169,West,Office,Notebook,1,4.50,0.05,completed
+O100264,2024-08-31,C0267,North,Electronics,Monitor,1,219.00,0.05,refunded
+O100294,2024-08-31,C0205,EAST,Home,Kettle,3,42.50,0.15,completed
+O100605,2024-08-31,C0248,West,Office,Notebook,1,4.50,0.05,completed
+O100773,2024-08-31,C0093,East,Home,Lamp,3,34.00,0.20,completed
+O100007,2024-09-01,C0214,North,Electronics,Headphones,2,89.00,0.05,completed
+O100120,2024-09-02,C0149,South,Outdoor,Water Bottle,1,18.00,,cancelled
+O100841,2024-09-02,C0127,East,Home,Kettle,1,42.50,0.05,completed
+O100097,2024-09-03,C0113,East,Electronics,Keyboard,1,49.50,0.20,refunded
+O100748,2024-09-03,C0126,West,Office,Pen Set,1,12.00,0.05,completed
+O100894,2024-09-03,C0027,West,Electronics,Monitor,5,219.00,0.15,completed
+O101282,2024-09-03,C0187,West,Office,Notebook,1,4.50,0.15,completed
+O101153,2024-09-04,C0294, South,Electronics,Headphones,1,89.00,0.05,completed
+O100092,2024-09-05,C0109,West,Home,Kettle,1,42.50,0.15,completed
+O100676,2024-09-05,C0048,West,Office,Notebook,2,4.50,0.20,completed
+O101067,2024-09-05,C0277,South,Home,Blender,4,79.00,0.10,completed
+O101253,2024-09-05,C0241,West,Outdoor,Water Bottle,1,18.00,,completed
+O101467,2024-09-06,C0117,West ,Office,Pen Set,1,12.00,0.10,completed
+O100222,2024-09-07,C0173,South,Home,Kettle,2,42.50,,refunded
+O100394,2024-09-07,C0140,West,Office,Notebook,2,4.50,0.20,completed
+O101071,2024-09-07,C0156,East,Outdoor,Backpack,2,59.00,0.05,completed
+O101175,2024-09-07,C0088,North,Office,Notebook,2,4.50,0.20,completed
+O100231,2024-09-08,C0147,North,Office,Notebook,1,4.50,0.05,completed
+O100413,2024-09-08,C0162,EAST,Home,Lamp,1,34.00,0.20,completed
+O100492,2024-09-08,C0138,NORTH,Electronics,Headphones,2,89.00,,completed
+O101006,2024-09-08,C0085,West,Outdoor,Water Bottle,1,18.00,,completed
+O101061,2024-09-08,C0036,North,Outdoor,Water Bottle,1,18.00,,completed
+O100480,2024-09-09,C0253,East,Electronics,Webcam,2,64.00,,completed
+O100556,2024-09-09,C0042,North,Office,Notebook,5,4.50,0.20,cancelled
+O100669,2024-09-09,C0086,north,Outdoor,Tent,3,189.00,0.10,completed
+O100720,2024-09-09,C0288,North,Office,Notebook,1,4.50,0.10,completed
+O100959,2024-09-09,C0066,South,Home,Blender,1,79.00,,completed
+O100051,2024-09-10,C0219,South,Electronics,Keyboard,2,49.50,,completed
+O100391,2024-09-10,C0260,North,Office,Pen Set,3,12.00,0.10,completed
+O100431,2024-09-10,C0170,East,Home,Blender,1,79.00,0.10,completed
+O100834,2024-09-10,C0017,North,Office,Pen Set,1,12.00,0.20,completed
+O101491,2024-09-11,C0169,South,Outdoor,Backpack,1,59.00,0.10,completed
+O101200,2024-09-12,C0090,East,Office,Pen Set,2,12.00,,completed
+O100037,2024-09-13,C0073,North,Electronics,Monitor,1,219.00,0.20,refunded
+O100779,2024-09-14,C0029,North,Office,Desk Organizer,1,27.00,0.10,refunded
+O100830,2024-09-14,C0202,North,Electronics,Webcam,3,64.00,0.10,completed
+O101206,2024-09-14,C0017,North,Home,Lamp,3,34.00,0.15,completed
+O100151,2024-09-15,C0116,South,Electronics,Monitor,1,219.00,0.05,completed
+O100444,2024-09-15,C0238,East,Outdoor,Backpack,1,59.00,0.10,completed
+O100838,2024-09-15,C0136,north,Office,Desk Organizer,2,27.00,,completed
+O100932,2024-09-15,C0161, East,Outdoor,Backpack,1,59.00,0.10,completed
+O100630,2024-09-16,C0208,WEST,Outdoor,Water Bottle,4,18.00,,completed
+O100807,2024-09-16,C0227,West,Home,Lamp,1,34.00,,refunded
+O100340,2024-09-17,C0162,North,Outdoor,Backpack,3,59.00,,refunded
+O100741,2024-09-17,C0021,South,Electronics,Webcam,2,64.00,,refunded
+O101302,2024-09-17,C0177,south,Outdoor,Tent,1,189.00,0.20,completed
+O101179,2024-09-18,C0021,EAST,Electronics,Monitor,1,219.00,,cancelled
+O100923,2024-09-19,C0116,North,Home,Kettle,3,42.50,0.05,completed
+O100948,2024-09-19,C0160,North,Home,Blender,1,79.00,0.10,cancelled
+O101123,2024-09-19,C0052,west,Outdoor,Water Bottle,1,18.00,0.05,completed
+O101146,2024-09-19,C0147,East,Outdoor,Water Bottle,1,18.00,0.10,refunded
+O101157,2024-09-19,C0256,East,Home,Kettle,1,42.50,,refunded
+O101275,2024-09-19,C0053,South,Outdoor,Tent,1,189.00,0.10,completed
+O100080,2024-09-20,C0278,South,Outdoor,Backpack,4,59.00,0.05,completed
+O100423,2024-09-20,C0272,west,Outdoor,Tent,1,189.00,,completed
+O100626,2024-09-20,C0069,East,Home,Lamp,2,34.00,0.05,completed
+O101160,2024-09-20,C0138,North,Electronics,Webcam,1,64.00,0.15,completed
+O100123,2024-09-21,C0217,South,Electronics,Webcam,1,64.00,0.20,completed
+O100136,2024-09-21,C0136,West,Home,Blender,1,79.00,,completed
+O101031,2024-09-21,C0059,North,Office,Notebook,2,4.50,,completed
+O100186,2024-09-22,C0042,East,Outdoor,Backpack,2,59.00,0.20,completed
+O101293,2024-09-22,C0262, North,Office,Desk Organizer,4,27.00,0.10,refunded
+O101462,2024-09-22,C0096,West,Office,Pen Set,1,12.00,0.10,completed
+O100633,2024-09-23,C0072,South,Home,Kettle,1,42.50,,completed
+O100990,2024-09-23,C0096,East,Office,Pen Set,1,12.00,0.10,completed
+O101177,2024-09-23,C0019,West,Outdoor,Tent,1,189.00,0.20,completed
+O101494,2024-09-23,C0285,East,Electronics,Monitor,3,219.00,0.15,cancelled
+O100806,2024-09-24,C0118,West,Outdoor,Water Bottle,4,18.00,0.05,completed
+O101014,2024-09-24,C0141,South,Office,Pen Set,1,12.00,0.20,completed
+O100174,2024-09-25,C0081,East,Home,Lamp,2,34.00,0.10,completed
+O100754,2024-09-25,C0255,North,Office,Pen Set,2,12.00,0.10,completed
+O101003,2024-09-25,C0121,North,Home,Kettle,1,42.50,0.10,completed
+O101106,2024-09-25,C0042,North,Electronics,Webcam,2,64.00,0.20,completed
+O100125,2024-09-26,C0262,North,Office,Pen Set,1,12.00,0.10,completed
+O100727,2024-09-27,C0006,North,Outdoor,Tent,2,189.00,,completed
+O100821,2024-09-27,C0179,South,Outdoor,Backpack,4,59.00,0.10,refunded
+O100166,2024-09-28,C0231,north,Home,Kettle,4,42.50,,completed
+O100555,2024-09-28,C0151,North,Home,Blender,1,79.00,,completed
+O100878,2024-09-28,C0097,North,Electronics,Monitor,5,219.00,0.15,refunded
+O101149,2024-09-28,C0028,East,Outdoor,Backpack,2,59.00,,completed
+O100467,2024-09-29,C0291,North,Home,Lamp,2,34.00,,refunded
+O101076,2024-09-29,C0224,East,Electronics,Keyboard,2,49.50,0.20,completed
+O100421,2024-09-30,C0100,north,Electronics,Headphones,1,89.00,0.05,completed
+O100435,2024-09-30,C0042,East,Office,Pen Set,2,12.00,0.05,completed
+O100823,2024-09-30,C0153,north,Electronics,Keyboard,4,49.50,,refunded
+O101111,2024-09-30,C0017,North,Office,Notebook,1,4.50,,completed
+O101134,2024-09-30,C0220,South,Outdoor,Tent,1,189.00,,completed
+O101139,2024-09-30,C0091,East,Outdoor,Backpack,1,59.00,,completed
+O101162,2024-09-30,C0269,West,Office,Pen Set,2,12.00,0.10,completed
+O100057,2024-10-01,C0038,South ,Outdoor,Water Bottle,1,18.00,0.05,completed
+O100205,2024-10-01,C0005,West,Office,Pen Set,4,12.00,0.20,completed
+O100713,2024-10-01,C0123,West,Home,Kettle,2,42.50,0.15,completed
+O100997,2024-10-01,C0254,east,Electronics,Keyboard,2,49.50,0.10,completed
+O100483,2024-10-02,C0070,EAST,Office,Notebook,4,4.50,0.05,completed
+O100850,2024-10-02,C0252, South,Electronics,Webcam,1,64.00,0.20,completed
+O100919,2024-10-02,C0072,east,Home,Lamp,2,34.00,0.10,completed
+O101180,2024-10-02,C0017, South,Outdoor,Tent,2,189.00,0.15,completed
+O101475,2024-10-02,C0042,North,Outdoor,Water Bottle,3,18.00,0.20,completed
+O101371,2024-10-03,C0299,West,Home,Kettle,2,42.50,,completed
+O100304,2024-10-04,C0007,North,Outdoor,Tent,3,189.00,0.10,completed
+O100952,2024-10-04,C0109,West,Home,Blender,1,79.00,,completed
+O100210,2024-10-05,C0209,North,Outdoor,Tent,1,189.00,0.15,completed
+O100899,2024-10-05,C0118,east,Home,Lamp,1,34.00,0.05,completed
+O100455,2024-10-06,C0017,West,Home,Blender,1,79.00,0.20,completed
+O100600,2024-10-06,C0231,east,Home,Blender,1,79.00,,completed
+O101228,2024-10-06,C0123,North,Electronics,Keyboard,4,49.50,0.20,completed
+O101317,2024-10-06,C0064,east,Electronics,Keyboard,2,49.50,,completed
+O100417,2024-10-07,C0046,West,Home,Kettle,2,42.50,0.05,refunded
+O101466,2024-10-07,C0259,North,Office,Desk Organizer,1,27.00,0.20,completed
+O100003,2024-10-08,C0154,North,Home,Lamp,1,34.00,0.15,completed
+O101349,2024-10-08,C0228,SOUTH,Home,Lamp,2,34.00,0.05,completed
+O101483,2024-10-08,C0078,North,Home,Blender,4,79.00,0.15,cancelled
+O100752,2024-10-09,C0039,North ,Office,Notebook,3,4.50,,completed
+O100073,2024-10-10,C0017,South,Home,Blender,1,79.00,0.05,completed
+O100557,2024-10-10,C0194,south,Electronics,Webcam,1,64.00,0.10,completed
+O100929,2024-10-10,C0284,West,Office,Desk Organizer,3,27.00,0.05,completed
+O101030,2024-10-10,C0208,West,Outdoor,Tent,1,189.00,0.20,completed
+O100216,2024-10-11,C0067,South,Office,Desk Organizer,5,27.00,0.05,completed
+O100284,2024-10-11,C0096,South,Office,Desk Organizer,1,27.00,0.15,completed
+O101273,2024-10-11,C0119,NORTH,Electronics,Monitor,3,219.00,,completed
+O100379,2024-10-12,C0295,east,Home,Kettle,2,42.50,0.15,completed
+O100496,2024-10-12,C0058,east,Electronics,Keyboard,1,49.50,0.15,completed
+O100142,2024-10-13,C0049,North,Office,Desk Organizer,1,27.00,,completed
+O100407,2024-10-13,C0092,West,Office,Pen Set,4,12.00,0.20,completed
+O100822,2024-10-13,C0188,South,Home,Lamp,1,34.00,0.20,completed
+O100996,2024-10-13,C0242,North,Office,Notebook,2,4.50,0.20,completed
+O101044,2024-10-14,C0014,East,Office,Notebook,1,4.50,0.20,completed
+O101054,2024-10-14,C0122,NORTH,Office,Desk Organizer,2,27.00,0.15,completed
+O101234,2024-10-14,C0299,North,Home,Lamp,1,34.00,0.20,completed
+O100318,2024-10-16,C0213,NORTH,Electronics,Headphones,1,89.00,0.20,cancelled
+O100427,2024-10-16,C0012,West,Electronics,Keyboard,1,49.50,0.10,completed
+O100578,2024-10-16,C0294,east,Outdoor,Tent,4,189.00,,completed
+O101089,2024-10-16,C0019,East,Home,Kettle,1,42.50,,completed
+O100028,2024-10-17,C0263,North,Electronics,Headphones,1,89.00,0.20,completed
+O100757,2024-10-17,C0294,North,Electronics,Webcam,2,64.00,,completed
+O100829,2024-10-17,C0020,SOUTH,Outdoor,Water Bottle,3,18.00,0.15,completed
+O101203,2024-10-17,C0038,North,Electronics,Keyboard,3,49.50,0.05,completed
+O101362,2024-10-17,C0266,East,Electronics,Monitor,1,219.00,,completed
+O100143,2024-10-18,C0077,West,Office,Pen Set,1,12.00,,completed
+O100813,2024-10-18,C0079,East,Home,Lamp,1,34.00,,completed
+O100985,2024-10-18,C0084,NORTH,Home,Kettle,2,42.50,,completed
+O101485,2024-10-18,C0060, West,Electronics,Keyboard,5,49.50,0.15,completed
+O100310,2024-10-19,C0191,north,Outdoor,Backpack,4,59.00,0.05,completed
+O100967,2024-10-19,C0215,East,Electronics,Headphones,1,89.00,,completed
+O101330,2024-10-19,C0216,East,Electronics,Headphones,1,89.00,0.10,completed
+O100619,2024-10-20,C0112,south,Office,Desk Organizer,3,27.00,0.05,completed
+O100039,2024-10-21,C0291,North,Home,Lamp,4,34.00,,completed
+O100639,2024-10-21,C0200,North,Outdoor,Backpack,2,59.00,,completed
+O100898,2024-10-21,C0242,North,Electronics,Webcam,5,64.00,0.15,completed
+O100374,2024-10-22,C0261,South,Outdoor,Backpack,1,59.00,0.05,refunded
+O100871,2024-10-22,C0029,South,Office,Notebook,1,4.50,0.10,completed
+O100962,2024-10-22,C0060,East,Outdoor,Tent,1,189.00,0.15,completed
+O100278,2024-10-23,C0058,West,Home,Lamp,1,34.00,,completed
+O100622,2024-10-23,C0025,North,Electronics,Webcam,2,64.00,,completed
+O101297,2024-10-23,C0246,NORTH,Electronics,Headphones,1,89.00,0.05,refunded
+O101352,2024-10-23,C0017,South,Home,Lamp,5,34.00,,completed
+O100279,2024-10-24,C0215,West,Office,Desk Organizer,3,27.00,0.10,completed
+O100432,2024-10-24,C0211,East,Electronics,Headphones,4,89.00,,refunded
+O100882,2024-10-24,C0205,West,Office,Pen Set,3,12.00,,completed
+O100422,2024-10-25,C0198,East,Office,Notebook,1,4.50,,refunded
+O100353,2024-10-26,C0013,South,Outdoor,Water Bottle,1,18.00,0.20,completed
+O100607,2024-10-26,C0088,North,Home,Blender,3,79.00,0.05,completed
+O100710,2024-10-26,C0094,west,Electronics,Keyboard,3,49.50,0.15,completed
+O100816,2024-10-26,C0069,South,Outdoor,Backpack,1,59.00,,completed
+O100913,2024-10-26,C0042,East,Home,Kettle,1,42.50,,completed
+O101389,2024-10-27,C0124, North,Electronics,Webcam,3,64.00,,completed
+O100561,2024-10-28,C0030,South,Home,Blender,1,79.00,0.15,completed
+O101355,2024-10-28,C0230,East,Office,Pen Set,5,12.00,,completed
+O100392,2024-10-29,C0228, South,Electronics,Monitor,2,219.00,,completed
+O100615,2024-10-29,C0146,North ,Outdoor,Tent,1,189.00,0.05,completed
+O100723,2024-10-29,C0110,east,Outdoor,Water Bottle,2,18.00,,completed
+O100862,2024-10-29,C0284,SOUTH,Home,Kettle,2,42.50,,completed
+O100939,2024-10-29,C0116,West,Home,Lamp,1,34.00,0.20,completed
+O101097,2024-10-29,C0022,south,Outdoor,Tent,1,189.00,,completed
+O101333,2024-10-29,C0211,NORTH,Office,Pen Set,2,12.00,0.10,completed
+O100533,2024-10-31,C0186,West,Office,Pen Set,1,12.00,0.10,completed
+O100893,2024-10-31,C0045,west,Office,Desk Organizer,2,27.00,,completed
+O101410,2024-10-31,C0045,EAST,Office,Desk Organizer,1,27.00,0.15,completed
+O100376,2024-11-01,C0056,East,Office,Notebook,4,4.50,0.10,completed
+O101471,2024-11-01,C0258,SOUTH,Office,Desk Organizer,1,27.00,,refunded
+O100390,2024-11-02,C0070,East,Office,Pen Set,3,12.00,0.15,completed
+O100860,2024-11-02,C0112,North,Electronics,Keyboard,1,49.50,0.10,completed
+O101126,2024-11-02,C0061,west,Office,Pen Set,4,12.00,0.05,completed
+O100330,2024-11-03,C0114,East,Electronics,Monitor,1,219.00,0.20,completed
+O100575,2024-11-03,C0063,South ,Office,Desk Organizer,4,27.00,0.20,completed
+O101216,2024-11-03,C0112,North,Home,Lamp,3,34.00,,completed
+O101405,2024-11-03,C0237,North,Electronics,Keyboard,1,49.50,0.15,completed
+O100218,2024-11-04,C0143, West,Outdoor,Tent,2,189.00,,completed
+O100244,2024-11-04,C0118,West,Outdoor,Backpack,1,59.00,,completed
+O100897,2024-11-04,C0142,West,Electronics,Monitor,2,219.00,0.10,completed
+O101318,2024-11-04,C0284,North,Office,Desk Organizer,1,27.00,0.15,completed
+O100547,2024-11-05,C0042,South,Home,Lamp,2,34.00,,completed
+O100072,2024-11-06,C0061,West,Outdoor,Water Bottle,1,18.00,,completed
+O100138,2024-11-07,C0149,east,Home,Kettle,2,42.50,0.20,completed
+O100517,2024-11-07,C0293,North,Outdoor,Backpack,1,59.00,0.10,refunded
+O100362,2024-11-08,C0271,East,Home,Kettle,1,42.50,,completed
+O100661,2024-11-08,C0261,North,Outdoor,Tent,1,189.00,0.15,completed
+O100408,2024-11-09,C0252,South,Outdoor,Water Bottle,1,18.00,0.20,completed
+O100300,2024-11-10,C0172,north,Electronics,Keyboard,4,49.50,,completed
+O101411,2024-11-11,C0097,WEST,Home,Kettle,1,42.50,0.20,cancelled
+O101420,2024-11-11,C0233,south,Outdoor,Backpack,1,59.00,0.10,completed
+O100289,2024-11-12,C0168,North,Electronics,Monitor,1,219.00,,completed
+O100474,2024-11-12,C0042,north,Home,Lamp,3,34.00,0.15,completed
+O100699,2024-11-12,C0135,SOUTH,Home,Lamp,1,34.00,0.15,refunded
+O101148,2024-11-12,C0151,East,Electronics,Monitor,1,219.00,0.05,completed
+O100395,2024-11-13,C0041,east,Outdoor,Water Bottle,2,18.00,,completed
+O100795,2024-11-13,C0290,West,Outdoor,Tent,1,189.00,,completed
+O100845,2024-11-13,C0230,West,Office,Notebook,1,4.50,,completed
+O100002,2024-11-14,C0080,North,Electronics,Webcam,1,64.00,,refunded
+O100054,2024-11-14,C0005,North,Home,Kettle,2,42.50,0.15,completed
+O100262,2024-11-14,C0263,North,Outdoor,Water Bottle,1,18.00,0.15,completed
+O100527,2024-11-14,C0026,North,Outdoor,Tent,4,189.00,,completed
+O100595,2024-11-14,C0202,South,Home,Kettle,1,42.50,0.10,completed
+O100858,2024-11-15,C0215,North,Outdoor,Tent,1,189.00,0.05,refunded
+O100864,2024-11-15,C0102, East,Home,Lamp,3,34.00,0.05,refunded
+O100282,2024-11-16,C0119,West,Electronics,Keyboard,4,49.50,,completed
+O100295,2024-11-16,C0052,West,Office,Notebook,1,4.50,0.10,completed
+O100980,2024-11-16,C0260,South,Home,Blender,1,79.00,0.15,cancelled
+O100453,2024-11-18,C0300,North,Electronics,Monitor,3,219.00,,completed
+O100410,2024-11-19,C0005,North,Outdoor,Water Bottle,1,18.00,0.10,completed
+O100853,2024-11-19,C0118,North,Office,Pen Set,1,12.00,0.20,completed
+O100736,2024-11-20,C0286,South,Electronics,Keyboard,3,49.50,,completed
+O101084,2024-11-20,C0088,South,Home,Blender,1,79.00,0.10,completed
+O101238,2024-11-20,C0287,North ,Office,Notebook,1,4.50,0.10,completed
+O100355,2024-11-21,C0129,east,Office,Desk Organizer,4,27.00,0.10,completed
+O100448,2024-11-21,C0249,North,Outdoor,Water Bottle,1,18.00,,completed
+O100515,2024-11-21,C0040,North,Outdoor,Water Bottle,1,18.00,,refunded
+O100911,2024-11-21,C0020,East,Office,Notebook,3,4.50,,completed
+O100951,2024-11-21,C0135,North ,Office,Notebook,2,4.50,0.15,completed
+O101048,2024-11-21,C0022,East,Electronics,Keyboard,1,49.50,0.10,completed
+O101087,2024-11-21,C0257,north,Home,Kettle,1,42.50,,completed
+O101201,2024-11-21,C0205,West,Office,Pen Set,2,12.00,,completed
+O101447,2024-11-21,C0153,North ,Home,Lamp,1,34.00,,completed
+O100768,2024-11-22,C0167,NORTH,Outdoor,Backpack,2,59.00,0.20,completed
+O101432,2024-11-22,C0060,north,Outdoor,Tent,2,189.00,,refunded
+O101450,2024-11-22,C0108,EAST,Office,Desk Organizer,4,27.00,0.20,completed
+O100121,2024-11-23,C0115,South,Electronics,Headphones,2,89.00,0.10,completed
+O100414,2024-11-23,C0031,South,Home,Blender,2,79.00,0.20,completed
+O100504,2024-11-23,C0088,North,Electronics,Headphones,2,89.00,0.20,completed
+O100651,2024-11-23,C0286,East ,Outdoor,Water Bottle,1,18.00,0.15,completed
+O100498,2024-11-24,C0173,SOUTH,Outdoor,Tent,4,189.00,,completed
+O100954,2024-11-24,C0198,West,Electronics,Webcam,3,64.00,0.10,completed
+O100291,2024-11-25,C0074,North,Outdoor,Tent,1,189.00,,refunded
+O100296,2024-11-25,C0083,north,Outdoor,Tent,2,189.00,0.05,completed
+O100824,2024-11-25,C0045,East,Electronics,Monitor,1,219.00,0.15,completed
+O100849,2024-11-25,C0204,east,Home,Lamp,1,34.00,0.20,completed
+O100128,2024-11-26,C0011,North,Outdoor,Tent,1,189.00,0.10,completed
+O100510,2024-11-26,C0180,East,Office,Notebook,1,4.50,0.05,completed
+O100867,2024-11-26,C0255,North,Home,Kettle,2,42.50,0.20,completed
+O101178,2024-11-26,C0056, North,Office,Pen Set,1,12.00,0.10,completed
+O101493,2024-11-26,C0091,South,Office,Desk Organizer,1,27.00,,completed
+O100101,2024-11-27,C0093,North,Outdoor,Water Bottle,1,18.00,0.10,completed
+O100636,2024-11-27,C0240,North,Electronics,Headphones,1,89.00,0.20,completed
+O101261,2024-11-27,C0164,South,Office,Pen Set,1,12.00,0.20,completed
+O101335,2024-11-27,C0247,East,Home,Lamp,2,34.00,,completed
+O101381,2024-11-27,C0005,North,Office,Pen Set,2,12.00,0.05,completed
+O100848,2024-11-28,C0094,EAST,Outdoor,Backpack,3,59.00,,refunded
+O101001,2024-11-28,C0171,East,Electronics,Keyboard,1,49.50,0.20,completed
+O100118,2024-11-30,C0123,North,Outdoor,Water Bottle,2,18.00,0.10,refunded
+O100516,2024-11-30,C0121,north,Electronics,Keyboard,3,49.50,0.05,completed
+O100691,2024-11-30,C0143,West ,Electronics,Headphones,2,89.00,,completed
+O100740,2024-11-30,C0003,SOUTH,Office,Desk Organizer,1,27.00,0.20,refunded
+O100694,2024-12-01,C0026,east,Home,Blender,1,79.00,,completed
+O100887,2024-12-01,C0011,east,Outdoor,Water Bottle,3,18.00,,refunded
+O101024,2024-12-01,C0238, North,Home,Blender,1,79.00,,completed
+O101207,2024-12-01,C0086,West,Electronics,Keyboard,4,49.50,,completed
+O100014,2024-12-02,C0151,West,Office,Desk Organizer,1,27.00,,cancelled
+O100287,2024-12-02,C0135,South,Office,Pen Set,3,12.00,,refunded
+O100307,2024-12-02,C0297,north,Outdoor,Water Bottle,1,18.00,0.15,completed
+O100323,2024-12-02,C0106,South,Office,Pen Set,1,12.00,0.20,completed
+O100367,2024-12-02,C0235,East,Electronics,Keyboard,4,49.50,0.10,completed
+O100489,2024-12-02,C0240,North,Home,Blender,1,79.00,0.10,completed
+O100966,2024-12-03,C0263,West,Electronics,Webcam,1,64.00,0.20,completed
+O101449,2024-12-03,C0039,West,Home,Lamp,1,34.00,,completed
+O101085,2024-12-04,C0010,West,Office,Pen Set,1,12.00,0.20,completed
+O101245,2024-12-05,C0222,North,Home,Kettle,1,42.50,0.20,completed
+O100071,2024-12-06,C0042,West,Outdoor,Backpack,3,59.00,,completed
+O100263,2024-12-06,C0171,south,Electronics,Webcam,3,64.00,,completed
+O100024,2024-12-07,C0155,North,Home,Blender,5,79.00,0.15,completed
+O100352,2024-12-07,C0184,North,Home,Kettle,1,42.50,,completed
+O100716,2024-12-07,C0081,East,Office,Pen Set,2,12.00,0.20,completed
+O100804,2024-12-07,C0069, East,Outdoor,Water Bottle,1,18.00,,completed
+O100237,2024-12-08,C0145,South,Home,Blender,1,79.00,0.10,completed
+O100828,2024-12-09,C0082,South,Outdoor,Backpack,3,59.00,,completed
+O100525,2024-12-10,C0163,East ,Office,Pen Set,3,12.00,0.15,completed
+O101066,2024-12-10,C0123,East,Home,Kettle,4,42.50,0.15,completed
+O101376,2024-12-10,C0186,North,Electronics,Webcam,3,64.00,0.15,completed
+O100592,2024-12-11,C0204,East,Electronics,Headphones,2,89.00,0.05,refunded
+O100904,2024-12-11,C0226,NORTH,Outdoor,Water Bottle,2,18.00,0.15,completed
+O100984,2024-12-11,C0114,EAST,Home,Kettle,1,42.50,,completed
+O101027,2024-12-11,C0156,South,Electronics,Webcam,1,64.00,,completed
+O101407,2024-12-11,C0168,North,Office,Pen Set,2,12.00,,completed
+O100972,2024-12-12,C0237,South,Electronics,Keyboard,1,49.50,0.20,completed
+O100358,2024-12-13,C0170,South,Outdoor,Water Bottle,2,18.00,,completed
+O100505,2024-12-13,C0258,South,Outdoor,Tent,1,189.00,,completed
+O101138,2024-12-13,C0067,East,Outdoor,Water Bottle,5,18.00,0.20,completed
+O101351,2024-12-13,C0212,north,Electronics,Webcam,1,64.00,0.15,completed
+O100378,2024-12-14,C0107,NORTH,Outdoor,Backpack,1,59.00,0.10,completed
+O101364,2024-12-14,C0013,South ,Office,Desk Organizer,2,27.00,,completed
+O100177,2024-12-15,C0181,South,Home,Lamp,3,34.00,,completed
+O100800,2024-12-15,C0203,North,Office,Notebook,2,4.50,,completed
+O101058,2024-12-18,C0262,North,Outdoor,Backpack,2,59.00,0.10,cancelled
+O101270,2024-12-18,C0057,South,Outdoor,Tent,5,189.00,0.05,completed
+O100065,2024-12-19,C0185,North,Home,Kettle,3,42.50,0.05,completed
+O100198,2024-12-19,C0070,North,Office,Desk Organizer,1,27.00,,completed
+O100377,2024-12-19,C0058,West,Outdoor,Backpack,4,59.00,,completed
+O101329,2024-12-19,C0112, South,Outdoor,Water Bottle,1,18.00,,completed
+O101046,2024-12-20,C0128,SOUTH,Home,Blender,1,79.00,0.15,completed
+O100482,2024-12-21,C0063,south,Electronics,Monitor,2,219.00,0.20,completed
+O101308,2024-12-21,C0215,South,Home,Kettle,5,42.50,,completed
+O100023,2024-12-22,C0298,North,Outdoor,Backpack,1,59.00,0.10,completed
+O100877,2024-12-22,C0056,north,Home,Kettle,1,42.50,0.10,completed
+O100793,2024-12-23,C0123,West,Office,Pen Set,1,12.00,0.05,completed
+O101041,2024-12-23,C0123,west,Outdoor,Tent,1,189.00,,completed
+O100601,2024-12-24,C0142,North,Outdoor,Water Bottle,3,18.00,,completed
+O100900,2024-12-24,C0017,west,Outdoor,Water Bottle,2,18.00,0.20,completed
+O101278,2024-12-24,C0088,EAST,Outdoor,Water Bottle,3,18.00,0.10,completed
+O100090,2024-12-25,C0062,South,Electronics,Webcam,2,64.00,0.20,completed
+O101440,2024-12-25,C0251,north,Electronics,Keyboard,1,49.50,0.15,completed
+O100302,2024-12-26,C0017,South,Electronics,Webcam,2,64.00,0.15,completed
+O101250,2024-12-29,C0295,East,Home,Kettle,3,42.50,,completed
+O100840,2024-12-30,C0258,North,Office,Notebook,2,4.50,0.20,completed
+O101341,2024-12-30,C0148, South,Electronics,Headphones,5,89.00,,completed
+O100107,2024-12-31,C0239,South,Outdoor,Water Bottle,1,18.00,0.20,completed
+O100297,2024-12-31,C0084,South,Office,Notebook,5,4.50,0.05,completed
+O101141,2024-12-31,C0087,North,Outdoor,Tent,1,189.00,,completed
+O100659,2025-01-01,C0042,north,Home,Kettle,1,42.50,,cancelled
+O100925,2025-01-01,C0018,East,Electronics,Webcam,1,64.00,0.05,completed
+O100970,2025-01-01,C0003,South,Office,Pen Set,1,12.00,0.20,completed
+O101383,2025-01-01,C0079,North,Electronics,Webcam,1,64.00,,completed
+O100188,2025-01-02,C0103,North,Home,Kettle,1,42.50,,completed
+O100308,2025-01-03,C0070,east,Electronics,Keyboard,4,49.50,0.10,cancelled
+O100447,2025-01-03,C0203,North,Outdoor,Backpack,2,59.00,0.15,completed
+O100027,2025-01-04,C0174,East,Home,Blender,1,79.00,0.20,completed
+O100190,2025-01-04,C0123,North ,Home,Blender,5,79.00,0.20,cancelled
+O100366,2025-01-04,C0004,West,Home,Kettle,1,42.50,0.20,completed
+O100570,2025-01-04,C0208,South,Outdoor,Backpack,2,59.00,,completed
+O100918,2025-01-04,C0112,West,Electronics,Monitor,3,219.00,,completed
+O100597,2025-01-05,C0130,south,Outdoor,Water Bottle,1,18.00,,completed
+O100759,2025-01-05,C0150,East,Outdoor,Tent,2,189.00,0.20,cancelled
+O101378,2025-01-05,C0087,South,Outdoor,Tent,2,189.00,0.05,cancelled
+O100981,2025-01-06,C0293,east,Office,Notebook,1,4.50,0.20,completed
+O101016,2025-01-06,C0178,SOUTH,Home,Lamp,2,34.00,0.20,completed
+O101169,2025-01-06,C0296,West,Home,Lamp,2,34.00,,completed
+O100393,2025-01-07,C0207,north,Office,Pen Set,1,12.00,0.15,completed
+O100250,2025-01-09,C0191,North,Electronics,Keyboard,1,49.50,,completed
+O100486,2025-01-09,C0190,North,Office,Pen Set,1,12.00,0.15,completed
+O100629,2025-01-09,C0107,North,Office,Pen Set,1,12.00,0.20,completed
+O100640,2025-01-09,C0284,West,Home,Lamp,3,34.00,0.15,completed
+O101072,2025-01-09,C0113,South,Outdoor,Tent,3,189.00,,completed
+O101397,2025-01-09,C0298,South,Office,Desk Organizer,1,27.00,0.15,completed
+O100167,2025-01-11,C0243,south,Electronics,Webcam,1,64.00,,completed
+O100602,2025-01-11,C0042,East,Outdoor,Backpack,2,59.00,,cancelled
+O100403,2025-01-12,C0091,North,Electronics,Webcam,1,64.00,0.20,completed
+O101442,2025-01-12,C0017,west,Outdoor,Tent,2,189.00,0.20,completed
+O100336,2025-01-13,C0293,West,Office,Pen Set,1,12.00,0.10,completed
+O100889,2025-01-13,C0221,EAST,Electronics,Headphones,4,89.00,,completed
+O101281,2025-01-13,C0133,South,Electronics,Keyboard,2,49.50,0.10,cancelled
+O101288,2025-01-13,C0195,South,Home,Kettle,2,42.50,,completed
+O100450,2025-01-14,C0247,North ,Outdoor,Tent,1,189.00,0.10,completed
+O100611,2025-01-14,C0129,North,Electronics,Headphones,2,89.00,0.10,completed
+O100094,2025-01-15,C0278,SOUTH,Office,Notebook,1,4.50,,completed
+O101188,2025-01-15,C0251,North,Home,Blender,2,79.00,0.20,completed
+O100975,2025-01-16,C0254,west,Outdoor,Tent,1,189.00,0.05,refunded
+O101304,2025-01-16,C0032,South,Office,Pen Set,2,12.00,,completed
+O100274,2025-01-17,C0129,East,Home,Kettle,1,42.50,0.15,completed
+O100812,2025-01-17,C0176,East,Home,Blender,1,79.00,0.10,completed
+O100942,2025-01-17,C0195,West ,Home,Lamp,3,34.00,0.05,completed
+O101240,2025-01-17,C0212,North,Home,Blender,1,79.00,0.20,completed
+O100099,2025-01-18,C0107, South,Office,Pen Set,1,12.00,0.15,completed
+O100236,2025-01-18,C0043,East,Office,Pen Set,4,12.00,0.05,completed
+O100464,2025-01-18,C0100,West,Electronics,Monitor,1,219.00,0.10,completed
+O100689,2025-01-18,C0204,North,Electronics,Keyboard,3,49.50,0.05,completed
+O101013,2025-01-18,C0221,South,Electronics,Headphones,1,89.00,0.15,completed
+O100404,2025-01-19,C0233,east,Home,Lamp,1,34.00,0.20,completed
+O100914,2025-01-19,C0068,South,Office,Notebook,1,4.50,0.05,completed
+O100935,2025-01-19,C0285,East,Outdoor,Tent,3,189.00,0.15,completed
+O101254,2025-01-19,C0018,west,Electronics,Monitor,1,219.00,0.10,completed
+O101339,2025-01-19,C0128,West,Outdoor,Tent,1,189.00,0.20,refunded
+O101375,2025-01-19,C0278,EAST,Electronics,Webcam,2,64.00,0.10,completed
+O101398,2025-01-19,C0199,West,Home,Blender,1,79.00,0.10,completed
+O100465,2025-01-20,C0267,East,Electronics,Webcam,2,64.00,0.05,completed
+O100693,2025-01-20,C0154,West,Office,Notebook,3,4.50,0.10,completed
+O100019,2025-01-21,C0145,South,Home,Lamp,1,34.00,0.10,completed
+O100022,2025-01-21,C0132,north,Office,Desk Organizer,1,27.00,0.20,completed
+O100292,2025-01-21,C0228,East,Home,Blender,1,79.00,0.05,refunded
+O101028,2025-01-21,C0110,west,Office,Desk Organizer,1,27.00,0.05,completed
+O101305,2025-01-21,C0277,East,Outdoor,Tent,1,189.00,0.05,refunded
+O100339,2025-01-22,C0111,North,Outdoor,Water Bottle,2,18.00,0.10,completed
+O100067,2025-01-23,C0264,East,Electronics,Monitor,1,219.00,,completed
+O100134,2025-01-23,C0079,East,Electronics,Monitor,1,219.00,,completed
+O100497,2025-01-23,C0088,West,Outdoor,Water Bottle,5,18.00,0.20,completed
+O101374,2025-01-23,C0176,North,Outdoor,Backpack,1,59.00,0.20,completed
+O101418,2025-01-23,C0121, South,Office,Desk Organizer,2,27.00,0.10,completed
+O101441,2025-01-23,C0021,North,Electronics,Monitor,5,219.00,,completed
+O100617,2025-01-24,C0042,South,Office,Notebook,1,4.50,0.15,completed
+O100774,2025-01-24,C0090,south,Home,Blender,2,79.00,,completed
+O101456,2025-01-24,C0111,North,Electronics,Keyboard,3,49.50,0.05,completed
+O100388,2025-01-25,C0277,East,Office,Pen Set,1,12.00,0.05,completed
+O100763,2025-01-25,C0060,West,Outdoor,Backpack,1,59.00,0.10,completed
+O101316,2025-01-25,C0088,North,Electronics,Headphones,1,89.00,0.10,completed
+O100021,2025-01-26,C0133,West,Electronics,Keyboard,1,49.50,0.15,cancelled
+O100131,2025-01-26,C0081,South,Electronics,Monitor,1,219.00,,completed
+O100149,2025-01-26,C0209,South,Home,Blender,3,79.00,0.20,completed
+O100077,2025-01-27,C0137,north,Home,Lamp,1,34.00,0.05,completed
+O100715,2025-01-27,C0042,North,Office,Notebook,4,4.50,,completed
+O100673,2025-01-29,C0200, South,Electronics,Headphones,3,89.00,,completed
+O101401,2025-01-29,C0171,East,Electronics,Webcam,1,64.00,0.15,completed
+O101425,2025-01-29,C0091,East,Electronics,Headphones,3,89.00,0.20,completed
+O100111,2025-01-30,C0169,East,Office,Pen Set,1,12.00,0.20,completed
+O100158,2025-01-30,C0269,East,Home,Lamp,4,34.00,0.10,completed
+O100400,2025-01-30,C0077,West,Office,Pen Set,2,12.00,,completed
+O100704,2025-01-30,C0237,West,Outdoor,Backpack,1,59.00,,cancelled
+O101284,2025-01-30,C0282,East,Office,Notebook,1,4.50,,completed
+O101158,2025-01-31,C0105,North,Office,Pen Set,1,12.00,0.05,completed
+O100363,2025-02-01,C0200,north,Electronics,Headphones,1,89.00,,cancelled
+O100798,2025-02-01,C0129,West ,Home,Kettle,2,42.50,0.05,completed
+O101150,2025-02-01,C0123,west,Electronics,Headphones,1,89.00,,cancelled
+O100524,2025-02-02,C0233,EAST,Home,Kettle,5,42.50,,completed
+O101144,2025-02-02,C0277,South,Electronics,Webcam,2,64.00,0.20,completed
+O100168,2025-02-03,C0013,East,Outdoor,Tent,1,189.00,0.05,cancelled
+O100314,2025-02-03,C0164,West,Home,Kettle,4,42.50,0.20,completed
+O100535,2025-02-03,C0024,west,Electronics,Webcam,2,64.00,0.20,completed
+O100686,2025-02-03,C0099,East,Office,Notebook,2,4.50,0.10,completed
+O100910,2025-02-03,C0047, North,Home,Lamp,3,34.00,0.05,refunded
+O100936,2025-02-03,C0035,South,Outdoor,Tent,1,189.00,,completed
+O101391,2025-02-03,C0080,North ,Home,Lamp,2,34.00,0.20,cancelled
+O100163,2025-02-04,C0209,East,Electronics,Webcam,3,64.00,0.05,completed
+O100187,2025-02-04,C0071,East,Electronics,Headphones,4,89.00,0.20,refunded
+O100397,2025-02-04,C0269,North,Office,Desk Organizer,2,27.00,0.15,cancelled
+O100500,2025-02-04,C0039,east,Home,Blender,1,79.00,,completed
+O100667,2025-02-04,C0119,North ,Electronics,Monitor,2,219.00,0.15,completed
+O100491,2025-02-05,C0213,South,Electronics,Webcam,1,64.00,0.20,completed
+O100869,2025-02-05,C0288,North,Outdoor,Backpack,5,59.00,0.05,completed
+O101168,2025-02-06,C0119,East,Outdoor,Water Bottle,1,18.00,0.10,cancelled
+O100810,2025-02-07,C0201,North,Outdoor,Water Bottle,3,18.00,,completed
+O100931,2025-02-07,C0068,West ,Outdoor,Water Bottle,2,18.00,,completed
+O101488,2025-02-07,C0088,NORTH,Home,Blender,3,79.00,0.15,completed
+O100819,2025-02-08,C0144,West,Electronics,Webcam,2,64.00,,completed
+O100901,2025-02-08,C0144,North,Outdoor,Tent,2,189.00,0.15,completed
+O101125,2025-02-08,C0095,North,Electronics,Keyboard,2,49.50,0.20,completed
+O100788,2025-02-10,C0017,West,Electronics,Webcam,2,64.00,0.05,completed
+O100922,2025-02-10,C0260,North,Office,Desk Organizer,5,27.00,,completed
+O101011,2025-02-11,C0011,South,Office,Notebook,5,4.50,0.05,completed
+O100110,2025-02-12,C0017,south,Home,Lamp,1,34.00,0.10,completed
+O100559,2025-02-12,C0166,East,Electronics,Headphones,2,89.00,,completed
+O100916,2025-02-12,C0255,East,Outdoor,Backpack,2,59.00,0.05,completed
+O100969,2025-02-12,C0254,South,Outdoor,Backpack,3,59.00,0.20,completed
+O101423,2025-02-12,C0239,East,Home,Lamp,1,34.00,0.15,completed
+O100103,2025-02-13,C0178,East,Electronics,Webcam,1,64.00,0.10,refunded
+O101098,2025-02-14,C0182,South,Electronics,Headphones,3,89.00,0.05,refunded
+O100033,2025-02-15,C0042,South,Electronics,Webcam,1,64.00,,completed
+O100311,2025-02-15,C0010,north,Office,Notebook,1,4.50,0.20,completed
+O100674,2025-02-15,C0033,North,Office,Pen Set,3,12.00,0.20,cancelled
+O100847,2025-02-15,C0125,east,Outdoor,Backpack,2,59.00,,completed
+O101094,2025-02-15,C0263,South,Home,Blender,1,79.00,,completed
+O101267,2025-02-15,C0177,South,Outdoor,Tent,3,189.00,,completed
+O100223,2025-02-16,C0297, East,Outdoor,Backpack,1,59.00,,completed
+O100879,2025-02-16,C0083,East,Outdoor,Tent,2,189.00,0.10,completed
+O101231,2025-02-16,C0269,North,Home,Lamp,1,34.00,0.10,completed
+O101433,2025-02-16,C0283,EAST,Office,Notebook,1,4.50,,cancelled
+O100251,2025-02-17,C0079,West,Office,Notebook,1,4.50,,cancelled
+O101218,2025-02-17,C0129, North,Office,Desk Organizer,4,27.00,0.15,completed
+O101448,2025-02-17,C0264, North,Outdoor,Backpack,1,59.00,0.15,completed
+O100211,2025-02-18,C0256,North,Office,Notebook,2,4.50,0.10,completed
+O100271,2025-02-18,C0042,South ,Home,Kettle,1,42.50,0.10,completed
+O101307,2025-02-18,C0268,South,Electronics,Webcam,1,64.00,,completed
+O101337,2025-02-18,C0101,North,Outdoor,Tent,3,189.00,,completed
+O101452,2025-02-18,C0021,South,Outdoor,Tent,2,189.00,0.10,completed
+O100255,2025-02-19,C0162,East,Office,Desk Organizer,1,27.00,,completed
+O100890,2025-02-19,C0034,south,Electronics,Headphones,2,89.00,0.15,completed
+O100909,2025-02-19,C0219,west,Home,Blender,1,79.00,,completed
+O100035,2025-02-20,C0291,North,Office,Desk Organizer,1,27.00,,completed
+O100145,2025-02-20,C0193,EAST,Home,Kettle,2,42.50,0.20,completed
+O100568,2025-02-20,C0091,south,Office,Pen Set,2,12.00,0.15,cancelled
+O101068,2025-02-20,C0042,South,Outdoor,Tent,3,189.00,0.15,completed
+O100441,2025-02-22,C0119,North,Outdoor,Water Bottle,1,18.00,0.10,completed
+O100471,2025-02-22,C0178,West,Home,Lamp,1,34.00,0.20,completed
+O100690,2025-02-22,C0118,West,Office,Pen Set,2,12.00,,completed
+O100502,2025-02-23,C0172,West,Home,Blender,2,79.00,0.10,completed
+O100881,2025-02-23,C0128,east,Office,Desk Organizer,1,27.00,0.10,completed
+O101244,2025-02-23,C0213,East,Electronics,Webcam,2,64.00,0.15,completed
+O101469,2025-02-23,C0092,East,Outdoor,Water Bottle,1,18.00,0.10,completed
+O100574,2025-02-24,C0130,EAST,Home,Kettle,1,42.50,0.10,cancelled
+O101348,2025-02-24,C0235,East,Electronics,Headphones,1,89.00,,completed
+O100196,2025-02-25,C0132,East,Electronics,Webcam,1,64.00,,completed
+O100446,2025-02-25,C0227,East,Electronics,Webcam,1,64.00,,completed
+O101074,2025-02-25,C0068,East,Outdoor,Tent,2,189.00,0.10,completed
+O101093,2025-02-25,C0140,South,Office,Pen Set,2,12.00,0.20,completed
+O100326,2025-02-26,C0244,EAST,Outdoor,Tent,1,189.00,0.20,completed
+O101118,2025-02-26,C0300,North,Electronics,Webcam,5,64.00,0.20,completed
+O100796,2025-02-27,C0089,North ,Home,Blender,2,79.00,0.05,completed
+O100672,2025-02-28,C0138, North,Home,Lamp,1,34.00,0.10,completed
+O100737,2025-02-28,C0221,West,Electronics,Keyboard,4,49.50,,refunded
+O100140,2025-03-01,C0141,north,Office,Desk Organizer,3,27.00,,completed
+O100618,2025-03-01,C0032,North,Home,Kettle,2,42.50,,completed
+O100221,2025-03-02,C0088,South,Outdoor,Tent,4,189.00,0.10,completed
+O100443,2025-03-03,C0146,South,Outdoor,Water Bottle,1,18.00,0.05,refunded
+O100670,2025-03-03,C0281,East,Outdoor,Tent,1,189.00,0.10,completed
+O100924,2025-03-03,C0010,North,Electronics,Monitor,1,219.00,,completed
+O101077,2025-03-03,C0037,West,Home,Kettle,4,42.50,0.10,completed
+O101356,2025-03-03,C0007,East,Outdoor,Water Bottle,1,18.00,0.15,completed
+O101404,2025-03-03,C0134,South,Electronics,Headphones,2,89.00,,completed
+O100625,2025-03-04,C0297,West,Office,Notebook,3,4.50,0.15,completed
+O101251,2025-03-05,C0282,WEST,Electronics,Headphones,2,89.00,0.15,completed
+O100044,2025-03-06,C0201,North,Electronics,Webcam,1,64.00,0.15,completed
+O101214,2025-03-06,C0139,west,Home,Lamp,2,34.00,0.10,completed
+O101417,2025-03-06,C0218,North,Home,Kettle,3,42.50,0.05,completed
+O100412,2025-03-07,C0052,SOUTH,Outdoor,Backpack,1,59.00,0.05,completed
+O100928,2025-03-07,C0177,North,Office,Pen Set,1,12.00,0.10,completed
+O101495,2025-03-07,C0198,East,Office,Pen Set,3,12.00,,completed
+O100650,2025-03-08,C0010,east,Electronics,Keyboard,1,49.50,0.05,completed
+O101217,2025-03-08,C0053,west,Home,Kettle,1,42.50,0.15,completed
+O100365,2025-03-09,C0017,South,Home,Blender,1,79.00,0.05,completed
+O101326,2025-03-09,C0127,South,Home,Blender,1,79.00,,completed
+O100635,2025-03-10,C0123,North,Electronics,Webcam,2,64.00,0.05,completed
+O100762,2025-03-11,C0123,WEST,Home,Kettle,2,42.50,0.10,completed
+O100046,2025-03-12,C0140,North,Electronics,Monitor,1,219.00,0.10,completed
+O100438,2025-03-12,C0271,north,Office,Pen Set,4,12.00,0.05,completed
+O100466,2025-03-12,C0002,North,Electronics,Headphones,2,89.00,0.05,completed
+O101120,2025-03-12,C0017,North,Electronics,Headphones,2,89.00,0.10,completed
+O101342,2025-03-12,C0275,East,Outdoor,Backpack,2,59.00,0.20,completed
+O100766,2025-03-13,C0286,EAST,Office,Notebook,1,4.50,,completed
+O101230,2025-03-13,C0300,South,Home,Lamp,1,34.00,0.10,completed
+O100718,2025-03-14,C0043,West,Outdoor,Water Bottle,1,18.00,0.20,completed
+O100802,2025-03-14,C0259,North,Office,Notebook,1,4.50,0.05,completed
+O101236,2025-03-14,C0130,WEST,Office,Pen Set,1,12.00,,completed
+O101249,2025-03-14,C0064,North ,Outdoor,Tent,2,189.00,0.10,completed
+O101315,2025-03-14,C0196,North,Home,Blender,1,79.00,,completed
+O101332,2025-03-14,C0017,south,Home,Kettle,2,42.50,0.20,completed
+O101486,2025-03-15,C0044,north,Electronics,Webcam,2,64.00,,completed
+O100113,2025-03-16,C0298,East,Electronics,Monitor,3,219.00,0.05,completed
+O101029,2025-03-16,C0265,East,Office,Desk Organizer,1,27.00,,completed
+O101088,2025-03-16,C0042,EAST,Electronics,Headphones,1,89.00,,completed
+O101434,2025-03-17,C0017,West,Home,Kettle,4,42.50,0.20,completed
+O100091,2025-03-18,C0216,North,Electronics,Monitor,1,219.00,0.15,completed
+O100183,2025-03-18,C0167,North,Electronics,Webcam,2,64.00,,completed
+O100513,2025-03-18,C0106,east,Office,Desk Organizer,1,27.00,,completed
+O100666,2025-03-18,C0184,West,Outdoor,Tent,5,189.00,,completed
+O100709,2025-03-18,C0244, West,Electronics,Keyboard,1,49.50,,completed
+O100833,2025-03-18,C0004,South,Office,Pen Set,3,12.00,0.10,completed
+O101166,2025-03-18,C0238, North,Electronics,Keyboard,3,49.50,,completed
+O101346,2025-03-18,C0169,East,Outdoor,Tent,1,189.00,0.20,completed
+O101373,2025-03-18,C0124,East,Electronics,Keyboard,3,49.50,,completed
+O100343,2025-03-19,C0192,North,Office,Desk Organizer,4,27.00,,completed
+O100567,2025-03-19,C0183,East,Office,Desk Organizer,1,27.00,0.20,completed
+O100572,2025-03-19,C0296,South,Electronics,Headphones,3,89.00,0.20,completed
+O100750,2025-03-20,C0272,East,Office,Notebook,1,4.50,0.20,completed
+O101032,2025-03-20,C0128,North,Electronics,Keyboard,1,49.50,,refunded
+O100084,2025-03-21,C0049,North,Outdoor,Water Bottle,1,18.00,0.05,completed
+O100344,2025-03-21,C0085,North,Electronics,Monitor,2,219.00,0.20,completed
+O100445,2025-03-21,C0044,North,Office,Notebook,2,4.50,0.20,completed
+O100937,2025-03-21,C0060,North,Outdoor,Tent,4,189.00,0.05,refunded
+O100655,2025-03-22,C0024,east,Office,Notebook,2,4.50,,completed
+O100663,2025-03-22,C0109,north,Electronics,Webcam,2,64.00,,completed
+O100333,2025-03-23,C0017,north,Outdoor,Backpack,1,59.00,,refunded
+O100370,2025-03-23,C0245, West,Home,Kettle,2,42.50,0.10,completed
+O100534,2025-03-23,C0272, North,Home,Kettle,2,42.50,,completed
+O100536,2025-03-23,C0042,East,Outdoor,Water Bottle,1,18.00,0.10,completed
+O100554,2025-03-23,C0191, North,Outdoor,Water Bottle,1,18.00,,completed
+O100780,2025-03-23,C0099,West,Electronics,Keyboard,3,49.50,,completed
+O100903,2025-03-23,C0114,North,Electronics,Headphones,5,89.00,,completed
+O101190,2025-03-23,C0283,North,Electronics,Keyboard,1,49.50,,completed
+O101243,2025-03-23,C0228,South,Electronics,Monitor,2,219.00,,cancelled
+O100260,2025-03-24,C0067,North,Office,Notebook,1,4.50,0.10,completed
+O100429,2025-03-24,C0120, North,Electronics,Keyboard,2,49.50,0.05,completed
+O100638,2025-03-24,C0191,west,Office,Desk Organizer,1,27.00,,completed
+O101202,2025-03-24,C0195,South,Electronics,Keyboard,1,49.50,0.15,completed
+O101101,2025-03-25,C0043,West,Office,Pen Set,1,12.00,0.15,completed
+O101431,2025-03-25,C0010,south,Outdoor,Backpack,1,59.00,,completed
+O101025,2025-03-26,C0237,SOUTH,Electronics,Monitor,1,219.00,,completed
+O100124,2025-03-27,C0207,North,Home,Blender,1,79.00,,refunded
+O101215,2025-03-27,C0068,south,Home,Kettle,2,42.50,0.05,refunded
+O100266,2025-03-28,C0028,South,Outdoor,Water Bottle,1,18.00,,completed
+O100811,2025-03-28,C0054,West,Electronics,Headphones,1,89.00,,refunded
+O100052,2025-03-29,C0062,East,Electronics,Webcam,2,64.00,,completed
+O100542,2025-03-30,C0016,South ,Office,Notebook,1,4.50,0.05,completed
+O100701,2025-03-30,C0020, North,Outdoor,Water Bottle,1,18.00,0.15,completed
+O100941,2025-03-30,C0230,North,Home,Kettle,1,42.50,0.10,completed
+O101387,2025-03-30,C0189,East ,Outdoor,Water Bottle,4,18.00,,completed
+O100675,2025-03-31,C0046,north,Outdoor,Tent,1,189.00,0.10,completed
+O101324,2025-03-31,C0017,WEST,Outdoor,Water Bottle,1,18.00,,completed
+O101309,2025-04-01,C0123,South,Office,Notebook,2,4.50,0.10,completed
+O100321,2025-04-02,C0017,North,Electronics,Monitor,1,219.00,,completed
+O101115,2025-04-02,C0179,North,Electronics,Keyboard,1,49.50,,completed
+O101165,2025-04-02,C0042,east,Outdoor,Tent,3,189.00,,completed
+O101269,2025-04-05,C0139,NORTH,Outdoor,Backpack,2,59.00,0.15,completed
+O101266,2025-04-06,C0207,North,Home,Blender,2,79.00,,completed
+O100181,2025-04-07,C0293,East,Office,Notebook,3,4.50,0.10,completed
+O100732,2025-04-07,C0201,South,Outdoor,Backpack,1,59.00,,completed
+O100609,2025-04-08,C0044,SOUTH,Electronics,Webcam,1,64.00,0.20,completed
+O100085,2025-04-09,C0082,East,Office,Desk Organizer,3,27.00,0.15,cancelled
+O100514,2025-04-09,C0265,North,Office,Pen Set,4,12.00,0.05,cancelled
+O100598,2025-04-09,C0094,North,Home,Kettle,2,42.50,0.15,completed
+O101132,2025-04-09,C0162,South,Electronics,Keyboard,1,49.50,0.20,completed
+O101155,2025-04-09,C0037,North,Outdoor,Water Bottle,2,18.00,,completed
+O100252,2025-04-10,C0043,south,Outdoor,Tent,2,189.00,0.10,completed
+O100854,2025-04-10,C0014,NORTH,Electronics,Monitor,1,219.00,0.15,completed
+O101482,2025-04-10,C0126,North,Outdoor,Tent,5,189.00,0.10,cancelled
+O101484,2025-04-10,C0016,south,Home,Kettle,5,42.50,,refunded
+O100068,2025-04-11,C0163,South,Home,Kettle,2,42.50,0.20,completed
+O100306,2025-04-11,C0098,South,Electronics,Monitor,1,219.00,0.20,completed
+O100409,2025-04-11,C0283,West,Office,Pen Set,2,12.00,0.10,completed
+O100785,2025-04-11,C0280,North,Home,Blender,2,79.00,0.20,completed
+O100074,2025-04-12,C0287,EAST,Home,Blender,1,79.00,0.20,refunded
+O100479,2025-04-12,C0036, West,Electronics,Headphones,2,89.00,,completed
+O100226,2025-04-13,C0259,East,Outdoor,Backpack,1,59.00,0.20,completed
+O101205,2025-04-13,C0048,East,Office,Desk Organizer,1,27.00,,completed
+O101246,2025-04-13,C0012,East ,Outdoor,Tent,2,189.00,0.10,completed
+O100061,2025-04-14,C0025,West,Electronics,Monitor,4,219.00,0.05,completed
+O100155,2025-04-14,C0097,East,Outdoor,Tent,1,189.00,,cancelled
+O100322,2025-04-15,C0155,East ,Office,Pen Set,4,12.00,0.20,refunded
+O100724,2025-04-15,C0075,East,Electronics,Keyboard,3,49.50,0.15,completed
+O100895,2025-04-15,C0077,West,Office,Pen Set,2,12.00,0.20,completed
+O100098,2025-04-17,C0193,South,Electronics,Keyboard,2,49.50,,completed
+O100164,2025-04-17,C0122,South,Office,Pen Set,3,12.00,0.10,completed
+O100964,2025-04-17,C0166,South ,Outdoor,Water Bottle,2,18.00,0.20,completed
+O101194,2025-04-17,C0016,north,Home,Lamp,1,34.00,0.10,completed
+O101277,2025-04-17,C0012,East,Home,Kettle,1,42.50,0.15,refunded
+O101096,2025-04-18,C0273,South,Office,Pen Set,1,12.00,0.15,completed
+O101286,2025-04-18,C0159,East,Home,Kettle,2,42.50,0.15,completed
+O100267,2025-04-19,C0180,West,Office,Notebook,1,4.50,,completed
+O100957,2025-04-19,C0109,East,Outdoor,Backpack,1,59.00,,completed
+O101103,2025-04-19,C0206,South,Office,Desk Organizer,2,27.00,0.15,completed
+O101414,2025-04-19,C0070,WEST,Electronics,Monitor,4,219.00,0.15,completed
+O101136,2025-04-20,C0199,South,Office,Notebook,2,4.50,0.05,completed
+O100053,2025-04-21,C0225,East,Outdoor,Backpack,1,59.00,,completed
+O100396,2025-04-21,C0035,east,Office,Notebook,2,4.50,0.20,completed
+O100665,2025-04-21,C0088,West,Outdoor,Tent,4,189.00,0.10,cancelled
+O100896,2025-04-21,C0084,North,Electronics,Keyboard,2,49.50,0.15,cancelled
+O101102,2025-04-22,C0288, North,Office,Notebook,1,4.50,0.20,completed
+O100265,2025-04-23,C0042,North,Electronics,Keyboard,5,49.50,0.15,completed
+O100331,2025-04-24,C0300,East,Office,Pen Set,1,12.00,,completed
+O100364,2025-04-25,C0161,North,Office,Notebook,1,4.50,0.05,completed
+O101091,2025-04-25,C0263,east,Electronics,Headphones,1,89.00,0.20,completed
+O101167,2025-04-25,C0034,South,Electronics,Keyboard,1,49.50,0.15,completed
+O101171,2025-04-26,C0135,East,Electronics,Monitor,5,219.00,0.10,completed
+O100424,2025-04-27,C0123,East,Home,Kettle,1,42.50,,completed
+O100963,2025-04-27,C0017,North,Office,Pen Set,1,12.00,,completed
+O100233,2025-04-28,C0200,West ,Office,Notebook,4,4.50,0.05,completed
+O100161,2025-04-30,C0249,South,Electronics,Keyboard,5,49.50,0.20,completed
+O101004,2025-04-30,C0017,East,Home,Kettle,1,42.50,0.05,completed
+O101347,2025-04-30,C0297,East,Electronics,Headphones,2,89.00,,completed
+O100064,2025-05-01,C0069,East,Electronics,Keyboard,1,49.50,0.15,completed
+O100247,2025-05-01,C0285,South,Home,Blender,1,79.00,0.10,completed
+O100784,2025-05-01,C0017,East,Outdoor,Tent,1,189.00,,refunded
+O101396,2025-05-01,C0113,south,Electronics,Webcam,1,64.00,0.10,completed
+O100312,2025-05-02,C0262,South ,Office,Notebook,3,4.50,0.15,completed
+O100678,2025-05-02,C0053,East,Office,Pen Set,1,12.00,0.10,completed
+O100920,2025-05-02,C0228,North,Outdoor,Backpack,2,59.00,0.05,completed
+O101300,2025-05-02,C0072, West,Outdoor,Tent,1,189.00,0.05,refunded
+O100004,2025-05-03,C0066,north,Outdoor,Backpack,1,59.00,0.15,completed
+O100614,2025-05-03,C0009,East,Electronics,Headphones,1,89.00,,completed
+O101135,2025-05-03,C0176,West,Office,Pen Set,1,12.00,0.05,completed
+O101492,2025-05-03,C0152,NORTH,Home,Blender,1,79.00,0.05,completed
+O100122,2025-05-04,C0180,west,Outdoor,Tent,1,189.00,,cancelled
+O100313,2025-05-04,C0077,South,Outdoor,Backpack,4,59.00,,completed
+O100627,2025-05-04,C0191,North,Home,Kettle,2,42.50,0.05,completed
+O100846,2025-05-04,C0274,North,Office,Desk Organizer,1,27.00,,completed
+O100977,2025-05-04,C0171,NORTH,Home,Lamp,3,34.00,0.15,completed
+O101189,2025-05-04,C0044,East,Home,Lamp,1,34.00,0.10,completed
+O101437,2025-05-04,C0025,south,Outdoor,Backpack,1,59.00,0.05,completed
+O100102,2025-05-05,C0033,West ,Outdoor,Backpack,1,59.00,0.10,completed
+O100817,2025-05-05,C0269,West,Outdoor,Water Bottle,1,18.00,,completed
+O100316,2025-05-06,C0041,East,Electronics,Keyboard,1,49.50,,completed
+O100599,2025-05-06,C0068,West,Home,Kettle,2,42.50,,completed
+O100087,2025-05-07,C0243,East,Outdoor,Water Bottle,1,18.00,,completed
+O100241,2025-05-07,C0116,NORTH,Home,Kettle,5,42.50,0.20,refunded
+O100360,2025-05-07,C0041,NORTH,Electronics,Monitor,1,219.00,0.20,refunded
+O101265,2025-05-07,C0013,West,Electronics,Keyboard,4,49.50,0.20,completed
+O101422,2025-05-07,C0210,North,Home,Lamp,3,34.00,,completed
+O100047,2025-05-08,C0181,North ,Outdoor,Tent,3,189.00,,refunded
+O100228,2025-05-08,C0237,South,Outdoor,Backpack,1,59.00,,completed
+O100293,2025-05-08,C0289,South,Office,Notebook,3,4.50,0.05,completed
+O100733,2025-05-08,C0088,south,Outdoor,Backpack,4,59.00,,completed
+O100883,2025-05-08,C0071,North,Outdoor,Water Bottle,1,18.00,0.10,cancelled
+O101010,2025-05-08,C0235,West,Office,Pen Set,4,12.00,0.05,completed
+O101481,2025-05-08,C0211, North,Home,Lamp,2,34.00,0.20,completed
+O100687,2025-05-09,C0099,SOUTH,Outdoor,Backpack,1,59.00,0.20,refunded
+O101069,2025-05-10,C0146,north,Home,Kettle,1,42.50,0.05,completed
+O100551,2025-05-12,C0017,East,Office,Notebook,2,4.50,,completed
+O100742,2025-05-12,C0149,South,Electronics,Webcam,3,64.00,0.20,completed
+O101065,2025-05-12,C0212,North,Outdoor,Water Bottle,1,18.00,0.10,completed
+O100351,2025-05-13,C0272,SOUTH,Home,Blender,1,79.00,0.10,completed
+O101075,2025-05-14,C0085,east,Electronics,Headphones,1,89.00,0.10,completed
+O101328,2025-05-14,C0259,NORTH,Outdoor,Water Bottle,1,18.00,0.05,refunded
+O101478,2025-05-14,C0219,North,Outdoor,Backpack,1,59.00,,refunded
+O100563,2025-05-15,C0145,South,Outdoor,Tent,1,189.00,0.10,completed
+O101287,2025-05-15,C0213,West,Home,Blender,2,79.00,0.10,completed
+O101439,2025-05-15,C0112,East,Office,Desk Organizer,2,27.00,,completed
+O100115,2025-05-17,C0214,East,Electronics,Monitor,1,219.00,,completed
+O100874,2025-05-17,C0213,East,Home,Lamp,4,34.00,0.05,completed
+O100006,2025-05-18,C0091,South,Office,Notebook,3,4.50,0.05,completed
+O100290,2025-05-18,C0002,East,Outdoor,Backpack,1,59.00,0.15,completed
+O100591,2025-05-18,C0268,South,Outdoor,Tent,1,189.00,,completed
+O101009,2025-05-19,C0042,East,Office,Notebook,4,4.50,0.05,completed
+O100059,2025-05-20,C0032,South,Outdoor,Backpack,1,59.00,0.20,completed
+O100325,2025-05-20,C0124,East,Electronics,Headphones,2,89.00,0.20,completed
+O100406,2025-05-20,C0298,North,Office,Desk Organizer,1,27.00,,completed
+O100475,2025-05-20,C0021,North,Office,Pen Set,1,12.00,0.05,completed
+O100506,2025-05-20,C0033,North,Home,Kettle,3,42.50,,cancelled
+O100986,2025-05-21,C0095,East,Outdoor,Backpack,1,59.00,,refunded
+O100562,2025-05-22,C0251,East,Electronics,Monitor,4,219.00,,refunded
+O100907,2025-05-22,C0199,South,Home,Blender,3,79.00,0.10,completed
+O101114,2025-05-22,C0197,East ,Outdoor,Water Bottle,1,18.00,,completed
+O101350,2025-05-22,C0162,NORTH,Office,Pen Set,2,12.00,,completed
+O100839,2025-05-23,C0159,East,Electronics,Keyboard,3,49.50,,completed
+O101108,2025-05-23,C0213,East,Outdoor,Water Bottle,1,18.00,0.15,completed
+O100783,2025-05-24,C0046,East,Electronics,Webcam,2,64.00,,completed
+O100930,2025-05-24,C0041,North,Outdoor,Water Bottle,2,18.00,0.15,refunded
+O101133,2025-05-24,C0238,West,Outdoor,Backpack,4,59.00,0.20,completed
+O100207,2025-05-25,C0229,West,Outdoor,Tent,4,189.00,0.10,refunded
+O100342,2025-05-25,C0089,South,Home,Kettle,5,42.50,0.10,completed
+O100387,2025-05-25,C0277,South,Home,Kettle,1,42.50,0.10,completed
+O101235,2025-05-25,C0055,North,Outdoor,Tent,1,189.00,0.20,completed
+O101393,2025-05-25,C0083,North,Electronics,Keyboard,2,49.50,0.05,completed
+O100327,2025-05-26,C0017,East,Electronics,Webcam,4,64.00,,completed
+O101053,2025-05-26,C0204,North,Electronics,Headphones,2,89.00,0.20,completed
+O100658,2025-05-27,C0024,north,Electronics,Keyboard,1,49.50,0.15,completed
+O100045,2025-05-28,C0065,West,Electronics,Monitor,1,219.00,,completed
+O100083,2025-05-28,C0099,West,Outdoor,Water Bottle,1,18.00,0.10,completed
+O100805,2025-05-28,C0145,East,Home,Kettle,1,42.50,,completed
+O101081,2025-05-28,C0099, North,Outdoor,Backpack,1,59.00,,completed
+O101421,2025-05-28,C0253,South,Office,Pen Set,1,12.00,,completed
+O100398,2025-05-29,C0057,south,Electronics,Monitor,1,219.00,0.05,refunded
+O100758,2025-05-29,C0122, West,Electronics,Keyboard,3,49.50,0.05,completed
+O101204,2025-05-29,C0062,North,Electronics,Monitor,1,219.00,0.10,completed
+O100048,2025-05-30,C0210,South,Home,Blender,2,79.00,0.20,completed
+O100229,2025-05-30,C0052, South,Office,Pen Set,1,12.00,0.10,completed
+O100765,2025-05-30,C0288,South,Home,Lamp,2,34.00,,completed
+O100141,2025-05-31,C0172,South,Home,Blender,5,79.00,,completed
+O100653,2025-05-31,C0088,North,Home,Lamp,1,34.00,0.05,completed
+O100781,2025-05-31,C0088,NORTH,Home,Kettle,2,42.50,,completed
+O100827,2025-05-31,C0069,North,Home,Blender,2,79.00,,completed
+O101056,2025-05-31,C0138,South,Outdoor,Water Bottle,2,18.00,0.15,completed
+O101336,2025-05-31,C0240,East,Office,Pen Set,1,12.00,0.10,completed
+O101386,2025-05-31,C0162,North,Home,Blender,1,79.00,0.10,completed
+O101499,2025-05-31,C0099,South,Electronics,Headphones,1,89.00,,completed
+O100112,2025-06-01,C0267,north,Home,Lamp,1,34.00,0.15,completed
+O100731,2025-06-02,C0088,South,Electronics,Monitor,1,219.00,,completed
+O101192,2025-06-02,C0156,East,Home,Kettle,2,42.50,0.15,cancelled
+O101321,2025-06-03,C0226,SOUTH,Outdoor,Backpack,2,59.00,0.05,completed
+O100114,2025-06-04,C0224,South,Office,Pen Set,2,12.00,0.15,completed
+O100305,2025-06-04,C0060,east,Office,Pen Set,1,12.00,0.10,completed
+O100081,2025-06-05,C0123,North,Outdoor,Water Bottle,1,18.00,0.15,completed
+O100275,2025-06-05,C0174,North,Home,Kettle,5,42.50,0.05,completed
+O100380,2025-06-05,C0123,West,Home,Kettle,2,42.50,,completed
+O100648,2025-06-05,C0085,NORTH,Outdoor,Water Bottle,1,18.00,0.05,completed
+O100749,2025-06-05,C0068, North,Electronics,Headphones,1,89.00,0.15,completed
+O100825,2025-06-05,C0273,west,Outdoor,Water Bottle,4,18.00,,completed
+O100178,2025-06-06,C0258,East,Office,Desk Organizer,1,27.00,,completed
+O100717,2025-06-06,C0042,West,Home,Kettle,3,42.50,,completed
+O100468,2025-06-07,C0017,North,Office,Pen Set,1,12.00,0.15,completed
+O101310,2025-06-07,C0035,east,Home,Blender,2,79.00,,completed
+O101480,2025-06-07,C0045,West,Electronics,Keyboard,2,49.50,0.05,completed
+O100692,2025-06-08,C0129,West,Home,Kettle,1,42.50,,completed
+O101122,2025-06-08,C0020,north,Office,Pen Set,3,12.00,0.20,completed
+O101247,2025-06-08,C0005,East ,Outdoor,Backpack,2,59.00,,completed
+O100317,2025-06-09,C0294,North,Outdoor,Water Bottle,3,18.00,0.20,completed
+O100341,2025-06-09,C0133,North,Home,Blender,1,79.00,0.10,completed
+O100508,2025-06-09,C0095,East,Outdoor,Water Bottle,1,18.00,0.20,completed
+O100987,2025-06-09,C0017,West,Outdoor,Tent,1,189.00,0.15,refunded
+O101176,2025-06-09,C0096,South,Home,Kettle,2,42.50,,completed
+O101172,2025-06-10,C0217,South,Office,Pen Set,3,12.00,0.05,completed
+O100034,2025-06-12,C0156,South,Home,Kettle,1,42.50,0.05,completed
+O100273,2025-06-12,C0017,North ,Outdoor,Water Bottle,1,18.00,0.20,completed
+O101142,2025-06-13,C0126,South,Outdoor,Backpack,1,59.00,0.20,completed
+O101191,2025-06-14,C0224,south,Home,Kettle,4,42.50,,completed
+O101259,2025-06-14,C0158,EAST,Office,Notebook,5,4.50,0.20,completed
+O100345,2025-06-15,C0051,West,Outdoor,Tent,1,189.00,0.15,completed
+O100469,2025-06-15,C0139,North,Electronics,Monitor,5,219.00,0.15,cancelled
+O100947,2025-06-15,C0017, West,Outdoor,Backpack,2,59.00,,completed
+O100016,2025-06-16,C0217,South,Outdoor,Backpack,2,59.00,,completed
+O100232,2025-06-17,C0201,East,Home,Lamp,1,34.00,0.20,completed
+O100276,2025-06-17,C0149,EAST,Outdoor,Tent,1,189.00,,completed
+O100664,2025-06-17,C0103,North,Outdoor,Water Bottle,2,18.00,0.20,completed
+O100684,2025-06-17,C0068,West ,Outdoor,Backpack,1,59.00,0.15,completed
+O100696,2025-06-18,C0196,South ,Electronics,Keyboard,4,49.50,,completed
+O100803,2025-06-18,C0086, West,Outdoor,Water Bottle,4,18.00,,completed
+O101227,2025-06-18,C0264,North,Electronics,Headphones,3,89.00,0.20,completed
+O101257,2025-06-18,C0205,North,Home,Blender,2,79.00,0.05,completed
+O101392,2025-06-18,C0062,South,Electronics,Webcam,2,64.00,,completed
+O100257,2025-06-19,C0220,North,Electronics,Headphones,1,89.00,,completed
+O100490,2025-06-19,C0267,North,Office,Notebook,3,4.50,0.05,completed
+O100743,2025-06-19,C0207, East,Home,Kettle,2,42.50,,cancelled
+O101095,2025-06-19,C0151,South,Outdoor,Tent,1,189.00,0.05,cancelled
+O100721,2025-06-20,C0196,East,Outdoor,Backpack,2,59.00,0.15,completed
+O100888,2025-06-20,C0197,North,Office,Desk Organizer,1,27.00,0.20,completed
+O101455,2025-06-20,C0017,East,Outdoor,Water Bottle,1,18.00,0.10,completed
+O100135,2025-06-21,C0287,South,Electronics,Webcam,1,64.00,0.20,completed
+O100604,2025-06-21,C0101,South,Home,Kettle,2,42.50,0.10,completed
+O100857,2025-06-21,C0015,west,Electronics,Webcam,2,64.00,0.20,completed
+O101232,2025-06-22,C0017,North,Outdoor,Backpack,2,59.00,,completed
+O101430,2025-06-22,C0291,North,Outdoor,Tent,4,189.00,0.05,completed
+O100239,2025-06-23,C0048,East,Office,Notebook,1,4.50,0.05,cancelled
+O100320,2025-06-23,C0291,West ,Electronics,Monitor,1,219.00,0.05,completed
+O101213,2025-06-23,C0059,East,Office,Pen Set,5,12.00,0.10,cancelled
+O100095,2025-06-24,C0056,South,Office,Desk Organizer,1,27.00,,completed
+O100119,2025-06-24,C0169,East,Office,Pen Set,2,12.00,0.05,completed
+O101303,2025-06-24,C0035,North,Office,Notebook,4,4.50,0.20,completed
+O101465,2025-06-24,C0126,East,Home,Blender,4,79.00,,completed
+O100520,2025-06-25,C0180,East,Home,Lamp,2,34.00,,completed
+O100831,2025-06-25,C0105,North,Outdoor,Backpack,1,59.00,0.05,refunded
+O100191,2025-06-26,C0017,East,Home,Lamp,4,34.00,,refunded
+O100531,2025-06-26,C0183,South,Office,Notebook,3,4.50,0.10,completed
+O100938,2025-06-26,C0113,South,Electronics,Headphones,4,89.00,0.05,completed
+O100988,2025-06-26,C0261, North,Outdoor,Tent,5,189.00,,refunded
+O101334,2025-06-26,C0202, South,Electronics,Headphones,1,89.00,0.15,refunded
+O100153,2025-06-27,C0193,west,Home,Kettle,1,42.50,0.10,completed
+O100359,2025-06-27,C0017,east,Electronics,Webcam,1,64.00,,completed
+O101399,2025-06-27,C0210,NORTH,Outdoor,Backpack,4,59.00,0.15,completed
+O100026,2025-06-28,C0267,east,Office,Desk Organizer,2,27.00,,completed
+O100154,2025-06-29,C0231,north,Office,Desk Organizer,2,27.00,0.20,completed
+O100437,2025-06-29,C0099,East,Electronics,Monitor,3,219.00,0.10,refunded
+O101446,2025-06-29,C0293,East,Outdoor,Tent,2,189.00,0.15,completed
+O100082,2025-07-01,C0226,north,Outdoor,Water Bottle,1,18.00,0.20,completed
+O100596,2025-07-01,C0111,North,Office,Pen Set,4,12.00,0.05,completed
+O100940,2025-07-01,C0145,NORTH,Outdoor,Tent,1,189.00,,completed
+O101130,2025-07-01,C0261,North,Home,Kettle,1,42.50,,completed
+O101424,2025-07-01,C0091,South,Home,Kettle,2,42.50,0.10,completed
+O100949,2025-07-02,C0177,east,Electronics,Monitor,1,219.00,,completed
+O101285,2025-07-02,C0226,North,Electronics,Webcam,2,64.00,0.10,completed
+O101468,2025-07-02,C0286,North,Home,Lamp,4,34.00,,cancelled
+O100104,2025-07-03,C0032,north,Home,Lamp,4,34.00,0.20,completed
+O100185,2025-07-03,C0111,South,Electronics,Keyboard,1,49.50,,completed
+O100856,2025-07-03,C0029, South,Home,Lamp,1,34.00,0.20,completed
+O100449,2025-07-04,C0284,North,Electronics,Webcam,2,64.00,,refunded
+O100540,2025-07-04,C0047,North,Office,Pen Set,2,12.00,0.10,completed
+O100971,2025-07-04,C0233,north,Electronics,Monitor,1,219.00,,completed
+O100050,2025-07-05,C0287,South,Electronics,Keyboard,1,49.50,,refunded
+O100583,2025-07-05,C0058,North ,Electronics,Monitor,1,219.00,,completed
+O100982,2025-07-05,C0282,North,Electronics,Headphones,1,89.00,,completed
+O101147,2025-07-05,C0110,South,Outdoor,Water Bottle,3,18.00,0.20,completed
+O100499,2025-07-06,C0017,North,Home,Lamp,4,34.00,0.05,refunded
+O101060,2025-07-06,C0088,West,Outdoor,Water Bottle,1,18.00,0.10,completed
+O100734,2025-07-07,C0123,North,Office,Desk Organizer,3,27.00,0.15,completed
+O100979,2025-07-07,C0238, North,Outdoor,Backpack,1,59.00,0.10,completed
+O101354,2025-07-07,C0039,East,Office,Notebook,1,4.50,0.05,completed
+O100015,2025-07-08,C0130,North,Home,Blender,5,79.00,0.15,completed
+O100357,2025-07-08,C0044,East,Office,Pen Set,1,12.00,,completed
+O100512,2025-07-08,C0146,North,Electronics,Monitor,3,219.00,0.15,completed
+O100739,2025-07-08,C0122,North,Office,Pen Set,1,12.00,0.05,completed
+O101438,2025-07-08,C0011,East,Home,Kettle,1,42.50,,completed
+O101464,2025-07-08,C0254,North,Home,Kettle,1,42.50,0.05,completed
+O100100,2025-07-09,C0126,North,Home,Kettle,2,42.50,,completed
+O100214,2025-07-09,C0028,North,Office,Notebook,1,4.50,0.05,completed
+O101034,2025-07-09,C0031,East,Electronics,Keyboard,1,49.50,0.05,completed
+O101113,2025-07-09,C0011,West,Office,Notebook,1,4.50,0.10,completed
+O100032,2025-07-10,C0039,West ,Office,Notebook,1,4.50,,completed
+O100329,2025-07-10,C0063,NORTH,Office,Desk Organizer,1,27.00,,completed
+O100369,2025-07-10,C0232,north,Electronics,Keyboard,1,49.50,,completed
+O100439,2025-07-10,C0064,West,Electronics,Keyboard,1,49.50,0.20,completed
+O100546,2025-07-10,C0155, South,Outdoor,Tent,1,189.00,0.15,completed
+O100582,2025-07-10,C0189,South,Office,Notebook,1,4.50,0.05,completed
+O100999,2025-07-10,C0022,North,Office,Pen Set,1,12.00,0.15,completed
+O101385,2025-07-10,C0082,east,Electronics,Keyboard,1,49.50,0.20,completed
+O101487,2025-07-10,C0172,North,Home,Blender,1,79.00,0.05,completed
+O100794,2025-07-11,C0077,South,Office,Pen Set,2,12.00,0.05,completed
+O101047,2025-07-11,C0142,North,Home,Kettle,1,42.50,,completed
+O101145,2025-07-11,C0286,South,Outdoor,Backpack,1,59.00,0.15,completed
+O100248,2025-07-12,C0150,South,Home,Blender,1,79.00,0.20,completed
+O100537,2025-07-12,C0024,South ,Home,Lamp,1,34.00,0.15,completed
+O101419,2025-07-12,C0010,North,Electronics,Headphones,1,89.00,,refunded
+O101445,2025-07-12,C0202, North,Home,Lamp,3,34.00,,completed
+O100624,2025-07-13,C0030,South,Electronics,Headphones,2,89.00,0.10,completed
+O100631,2025-07-13,C0295,West,Office,Pen Set,2,12.00,,completed
+O101151,2025-07-13,C0084,North,Electronics,Webcam,4,64.00,0.10,refunded
+O100529,2025-07-15,C0053,South,Home,Lamp,2,34.00,,completed
+O100652,2025-07-15,C0007,North,Outdoor,Backpack,4,59.00,0.15,cancelled
+O100760,2025-07-15,C0253,North,Outdoor,Water Bottle,1,18.00,,refunded
+O101453,2025-07-15,C0112,South,Office,Notebook,2,4.50,,completed
+O100478,2025-07-16,C0150,east,Outdoor,Backpack,1,59.00,0.20,completed
+O100657,2025-07-16,C0265,North,Office,Desk Organizer,2,27.00,,completed
+O101156,2025-07-16,C0213,South ,Outdoor,Backpack,2,59.00,0.05,completed
+O100272,2025-07-17,C0001,WEST,Electronics,Webcam,3,64.00,,completed
+O100866,2025-07-17,C0024,North,Outdoor,Tent,4,189.00,0.15,completed
+O101408,2025-07-17,C0104,East,Office,Pen Set,3,12.00,0.10,cancelled
+O100062,2025-07-18,C0231,South,Home,Kettle,3,42.50,,completed
+O100281,2025-07-18,C0228,North,Home,Blender,1,79.00,,completed
+O100683,2025-07-18,C0220,North,Home,Lamp,1,34.00,,completed
+O100851,2025-07-18,C0087,West ,Electronics,Headphones,1,89.00,,completed
+O100401,2025-07-19,C0017,east,Home,Lamp,2,34.00,0.20,refunded
+O100335,2025-07-20,C0100,East,Office,Desk Organizer,1,27.00,0.20,completed
+O100668,2025-07-20,C0052,South,Electronics,Headphones,2,89.00,0.15,completed
+O100797,2025-07-20,C0274,South,Electronics,Monitor,4,219.00,0.15,completed
+O101043,2025-07-20,C0264,East,Electronics,Monitor,1,219.00,,completed
+O100855,2025-07-21,C0046,north,Office,Notebook,1,4.50,0.10,completed
+O101005,2025-07-21,C0157,North,Outdoor,Water Bottle,4,18.00,0.05,completed
+O100324,2025-07-22,C0298,West,Electronics,Keyboard,1,49.50,0.15,completed
+O100973,2025-07-22,C0002,east,Outdoor,Backpack,1,59.00,,completed
+O101463,2025-07-22,C0018,South,Outdoor,Tent,4,189.00,,completed
+O100488,2025-07-23,C0078,West,Office,Pen Set,2,12.00,0.20,completed
+O100826,2025-07-23,C0280,South,Home,Lamp,2,34.00,,completed
+O101059,2025-07-23,C0042,North,Electronics,Monitor,3,219.00,,completed
+O101078,2025-07-23,C0026,West,Outdoor,Water Bottle,2,18.00,,completed
+O100269,2025-07-24,C0046,West,Home,Lamp,1,34.00,0.15,completed
+O100286,2025-07-25,C0248,East,Home,Lamp,5,34.00,,completed
+O100461,2025-07-25,C0192,East,Home,Blender,1,79.00,0.15,completed
+O101193,2025-07-25,C0202, North,Office,Desk Organizer,1,27.00,0.20,completed
+O100182,2025-07-26,C0051, East,Outdoor,Backpack,1,59.00,0.20,completed
+O100956,2025-07-26,C0083,East,Electronics,Monitor,1,219.00,0.15,completed
+O101211,2025-07-26,C0124,South,Home,Blender,4,79.00,0.15,cancelled
+O100998,2025-07-27,C0057,North,Electronics,Headphones,1,89.00,,completed
+O100645,2025-07-28,C0180,South ,Electronics,Webcam,1,64.00,,completed
+O100130,2025-07-29,C0027,North,Office,Notebook,1,4.50,0.05,completed
+O100544,2025-07-29,C0112,East,Home,Lamp,3,34.00,0.15,completed
+O100695,2025-07-29,C0238,South,Electronics,Webcam,1,64.00,0.15,cancelled
+O101361,2025-07-29,C0123,West,Electronics,Keyboard,2,49.50,,completed
+O100156,2025-07-30,C0017, West,Electronics,Monitor,3,219.00,,completed
+O100249,2025-07-30,C0010,East,Electronics,Headphones,1,89.00,,completed
+O101062,2025-07-30,C0189,West,Office,Desk Organizer,1,27.00,,completed
+O101184,2025-07-31,C0014,West,Electronics,Headphones,1,89.00,,completed
+O100179,2025-08-01,C0199,EAST,Office,Desk Organizer,3,27.00,0.20,completed
+O100477,2025-08-01,C0122,north,Office,Notebook,2,4.50,,completed
+O100581,2025-08-01,C0097,South,Electronics,Monitor,2,219.00,0.10,completed
+O100747,2025-08-01,C0170,NORTH,Electronics,Monitor,1,219.00,0.15,refunded
+O100917,2025-08-01,C0123,west,Home,Blender,1,79.00,0.05,completed
+O100950,2025-08-01,C0082,East,Outdoor,Tent,1,189.00,0.05,completed
+O100434,2025-08-02,C0245,NORTH,Electronics,Webcam,3,64.00,0.05,completed
+O100608,2025-08-02,C0114,West,Home,Lamp,1,34.00,,completed
+O100775,2025-08-02,C0163,South,Home,Kettle,1,42.50,,refunded
+O101242,2025-08-02,C0128,north,Office,Pen Set,2,12.00,0.10,completed
+O100126,2025-08-03,C0088, North,Home,Lamp,2,34.00,,completed
+O100837,2025-08-03,C0296,North,Electronics,Keyboard,3,49.50,0.10,refunded
+O101036,2025-08-03,C0127,east,Office,Notebook,1,4.50,0.15,cancelled
+O101295,2025-08-03,C0144,north,Outdoor,Backpack,3,59.00,0.05,completed
+O100105,2025-08-04,C0171,East,Electronics,Headphones,1,89.00,,completed
+O100200,2025-08-04,C0080,West,Outdoor,Backpack,2,59.00,0.05,completed
+O101070,2025-08-04,C0048,North,Office,Pen Set,2,12.00,0.20,completed
+O100009,2025-08-05,C0274,South,Home,Kettle,1,42.50,,completed
+O100227,2025-08-05,C0147,East,Outdoor,Backpack,1,59.00,,completed
+O100430,2025-08-05,C0066,North,Home,Blender,2,79.00,,completed
+O100519,2025-08-05,C0113,South,Home,Kettle,1,42.50,0.15,completed
+O100628,2025-08-05,C0199,North,Outdoor,Water Bottle,2,18.00,0.20,completed
+O101100,2025-08-05,C0126,East,Electronics,Monitor,5,219.00,0.10,cancelled
+O100150,2025-08-06,C0143,west,Office,Pen Set,2,12.00,0.10,completed
+O100152,2025-08-06,C0127, North,Office,Notebook,1,4.50,0.10,completed
+O100383,2025-08-06,C0042,East ,Office,Notebook,2,4.50,0.05,completed
+O100868,2025-08-06,C0005,SOUTH,Home,Kettle,1,42.50,0.20,completed
+O101426,2025-08-06,C0272, West,Home,Blender,1,79.00,0.15,completed
+O100656,2025-08-07,C0198,West,Office,Notebook,1,4.50,,completed
+O100968,2025-08-07,C0099,North ,Electronics,Monitor,1,219.00,,completed
+O101429,2025-08-07,C0176,East,Home,Kettle,3,42.50,,completed
+O100375,2025-08-08,C0250,East,Home,Kettle,1,42.50,,completed
+O100992,2025-08-08,C0278,east,Outdoor,Water Bottle,2,18.00,0.15,completed
+O101313,2025-08-08,C0148,North,Home,Lamp,1,34.00,0.15,completed
+O100268,2025-08-09,C0249,North,Home,Lamp,2,34.00,,completed
+O100433,2025-08-09,C0113,East,Outdoor,Water Bottle,2,18.00,,completed
+O100771,2025-08-10,C0254,North,Electronics,Headphones,1,89.00,0.10,completed
+O101276,2025-08-10,C0235,North,Home,Kettle,2,42.50,0.20,completed
+O100189,2025-08-11,C0275,East,Outdoor,Backpack,1,59.00,0.05,completed
+O100419,2025-08-11,C0194,East,Electronics,Headphones,1,89.00,0.20,completed
+O101283,2025-08-11,C0111,South,Outdoor,Water Bottle,1,18.00,,completed
+O101344,2025-08-11,C0165,east,Office,Notebook,1,4.50,0.05,completed
+O100682,2025-08-12,C0092,North,Outdoor,Tent,2,189.00,0.15,cancelled
+O100801,2025-08-12,C0071,west,Home,Kettle,2,42.50,,completed
+O100989,2025-08-12,C0277,EAST,Outdoor,Tent,2,189.00,0.20,completed
+O101161,2025-08-12,C0278,North,Electronics,Headphones,2,89.00,,completed
+O101222,2025-08-13,C0286,East ,Outdoor,Tent,1,189.00,0.05,completed
+O100069,2025-08-14,C0186,South,Home,Lamp,3,34.00,,completed
+O101051,2025-08-14,C0293,South,Outdoor,Backpack,1,59.00,,completed
+O100013,2025-08-15,C0017,North,Outdoor,Backpack,1,59.00,,completed
+O100213,2025-08-15,C0251,North,Outdoor,Water Bottle,5,18.00,0.15,completed
+O100253,2025-08-15,C0095,East,Outdoor,Water Bottle,1,18.00,0.10,completed
+O100585,2025-08-16,C0196,South,Outdoor,Water Bottle,1,18.00,,completed
+O101233,2025-08-16,C0153,East,Electronics,Monitor,1,219.00,0.15,completed
+O100270,2025-08-17,C0270,West,Office,Pen Set,1,12.00,,completed
+O100511,2025-08-17,C0188,North,Home,Kettle,4,42.50,,completed
+O100729,2025-08-17,C0044,North,Office,Pen Set,1,12.00,0.20,completed
+O101428,2025-08-18,C0048,East,Home,Blender,4,79.00,0.10,completed
+O100700,2025-08-19,C0202,South,Electronics,Headphones,1,89.00,0.05,completed
+O101382,2025-08-19,C0115,East,Office,Desk Organizer,4,27.00,0.10,completed
+O100036,2025-08-20,C0041,West,Home,Kettle,2,42.50,0.15,completed
+O100373,2025-08-20,C0284,North,Outdoor,Tent,3,189.00,0.20,completed
+O101435,2025-08-21,C0064,South,Home,Blender,2,79.00,0.15,completed
+O100384,2025-08-22,C0187,West,Home,Kettle,1,42.50,,completed
+O100703,2025-08-22,C0084,East,Home,Lamp,2,34.00,0.10,cancelled
+O101221,2025-08-22,C0023,West,Home,Kettle,2,42.50,0.20,completed
+O100202,2025-08-23,C0057,East,Office,Notebook,1,4.50,,completed
+O100523,2025-08-23,C0089,South,Electronics,Monitor,5,219.00,0.20,completed
+O100712,2025-08-23,C0067,west,Home,Lamp,1,34.00,,completed
+O100660,2025-08-24,C0180,North,Outdoor,Water Bottle,1,18.00,0.05,refunded
+O101035,2025-08-24,C0240,north,Home,Lamp,3,34.00,0.10,completed
+O100063,2025-08-25,C0123,East,Outdoor,Tent,1,189.00,0.05,completed
+O100235,2025-08-26,C0004,north,Electronics,Monitor,2,219.00,0.05,completed
+O100458,2025-08-26,C0099,South,Outdoor,Water Bottle,1,18.00,0.10,completed
+O100225,2025-08-27,C0259,north,Office,Desk Organizer,2,27.00,0.10,completed
+O100451,2025-08-27,C0193,North,Home,Kettle,1,42.50,,refunded
+O101057,2025-08-27,C0225,North,Outdoor,Tent,2,189.00,,refunded
+O101451,2025-08-27,C0126, East,Home,Lamp,4,34.00,0.10,completed
+O100117,2025-08-28,C0166,East,Office,Pen Set,2,12.00,0.10,completed
+O100242,2025-08-28,C0086,West,Electronics,Keyboard,3,49.50,0.10,completed
+O101173,2025-08-29,C0136,South,Home,Kettle,1,42.50,,completed
+O100010,2025-08-30,C0296,East,Office,Notebook,1,4.50,0.15,completed
+O101023,2025-08-30,C0257, East,Electronics,Webcam,2,64.00,0.20,completed
+O101119,2025-08-30,C0277,North,Home,Blender,3,79.00,,completed
+O101320,2025-08-30,C0017,North,Outdoor,Backpack,3,59.00,0.15,completed
+O101497,2025-08-30,C0242,West,Home,Blender,2,79.00,,completed
+O100277,2025-08-31,C0097,North,Outdoor,Tent,1,189.00,0.15,refunded
+O100621,2025-08-31,C0123,East,Home,Blender,5,79.00,,completed
+O101082,2025-08-31,C0273,North,Home,Lamp,1,34.00,0.15,cancelled
+O101186,2025-08-31,C0030,SOUTH,Outdoor,Backpack,2,59.00,0.05,refunded
+O100770,2025-09-01,C0254,East,Electronics,Webcam,3,64.00,,completed
+O101021,2025-09-01,C0216,East,Office,Notebook,1,4.50,,refunded
+O101263,2025-09-01,C0014,East ,Outdoor,Backpack,1,59.00,0.15,completed
+O100564,2025-09-02,C0120,East,Home,Blender,1,79.00,0.05,completed
+O101457,2025-09-03,C0011,South ,Electronics,Headphones,1,89.00,,completed
+O100456,2025-09-04,C0017,South,Office,Notebook,2,4.50,0.10,completed
+O100462,2025-09-04,C0186,South,Home,Kettle,1,42.50,0.20,completed
+O100777,2025-09-04,C0109,North,Electronics,Keyboard,3,49.50,0.10,completed
+O100927,2025-09-04,C0035,north,Outdoor,Water Bottle,2,18.00,,completed
+O100934,2025-09-04,C0215,NORTH,Electronics,Webcam,2,64.00,,completed
+O100789,2025-09-05,C0148, South,Electronics,Headphones,1,89.00,,completed
+O101086,2025-09-05,C0217,South,Outdoor,Water Bottle,2,18.00,0.20,refunded
+O101436,2025-09-05,C0284,South,Office,Pen Set,2,12.00,0.15,completed
+O100137,2025-09-06,C0264,North,Office,Pen Set,1,12.00,0.05,completed
+O100180,2025-09-06,C0042,west,Office,Desk Organizer,3,27.00,,refunded
+O100576,2025-09-06,C0065,East,Electronics,Keyboard,1,49.50,0.10,cancelled
+O101018,2025-09-06,C0019,west,Outdoor,Tent,1,189.00,0.05,completed
+O101174,2025-09-06,C0068,East ,Home,Kettle,2,42.50,0.10,completed
+O101248,2025-09-06,C0168,East,Electronics,Headphones,4,89.00,,completed
+O101379,2025-09-06,C0246,south,Office,Desk Organizer,1,27.00,0.05,completed
+O100147,2025-09-07,C0133,NORTH,Outdoor,Tent,2,189.00,,completed
+O100644,2025-09-07,C0255,South,Electronics,Headphones,1,89.00,,cancelled
+O101409,2025-09-07,C0223,East,Office,Notebook,1,4.50,0.15,completed
+O100001,2025-09-08,C0017, East,Electronics,Webcam,2,64.00,,completed
+O100258,2025-09-08,C0123,South,Home,Kettle,2,42.50,,completed
+O100503,2025-09-08,C0276, North,Electronics,Webcam,1,64.00,0.15,completed
+O101388,2025-09-09,C0273,WEST,Outdoor,Backpack,1,59.00,,completed
+O100089,2025-09-10,C0263,West,Electronics,Webcam,1,64.00,,completed
+O101007,2025-09-10,C0276,East,Home,Blender,2,79.00,,completed
+O100066,2025-09-11,C0038,North,Home,Kettle,1,42.50,0.20,completed
+O100861,2025-09-11,C0284,North,Outdoor,Water Bottle,1,18.00,0.05,completed
+O100526,2025-09-12,C0223, East,Electronics,Webcam,2,64.00,0.10,completed
+O100545,2025-09-12,C0099,East ,Outdoor,Water Bottle,5,18.00,0.10,completed
+O101412,2025-09-12,C0288,SOUTH,Home,Kettle,4,42.50,,completed
+O100420,2025-09-13,C0295,East,Outdoor,Water Bottle,2,18.00,0.10,refunded
+O100549,2025-09-13,C0089,East,Office,Notebook,2,4.50,0.20,completed
+O100755,2025-09-13,C0048,EAST,Home,Kettle,2,42.50,0.15,completed
+O101033,2025-09-13,C0071,East,Office,Pen Set,1,12.00,,completed
+O100460,2025-09-14,C0021,West,Home,Kettle,1,42.50,0.10,completed
+O100685,2025-09-14,C0071,south,Office,Notebook,2,4.50,,completed
+O100722,2025-09-14,C0048,South,Electronics,Headphones,3,89.00,0.05,refunded
+O101112,2025-09-14,C0284,North,Electronics,Keyboard,4,49.50,0.05,completed
+O100254,2025-09-15,C0050,North,Home,Blender,1,79.00,0.10,completed
+O101080,2025-09-15,C0175,south,Home,Kettle,1,42.50,0.05,completed
+O101197,2025-09-15,C0054,West,Office,Pen Set,1,12.00,0.20,completed
+O100146,2025-09-16,C0087,East,Home,Blender,1,79.00,,completed
+O100706,2025-09-16,C0064,South,Electronics,Keyboard,1,49.50,0.05,completed
+O100843,2025-09-16,C0014, South,Home,Lamp,3,34.00,0.20,completed
+O100965,2025-09-16,C0061,south,Electronics,Headphones,2,89.00,0.10,completed
+O101159,2025-09-16,C0095,North,Home,Lamp,5,34.00,0.20,completed
+O101325,2025-09-17,C0017,East,Outdoor,Water Bottle,5,18.00,0.15,completed
+O100637,2025-09-18,C0275,West,Outdoor,Water Bottle,1,18.00,0.15,completed
+O101496,2025-09-18,C0262,SOUTH,Home,Blender,2,79.00,,completed
+O100315,2025-09-19,C0257,West,Office,Notebook,1,4.50,0.10,completed
+O101223,2025-09-19,C0066,EAST,Office,Pen Set,1,12.00,0.05,completed
+O100338,2025-09-20,C0115,SOUTH,Electronics,Headphones,1,89.00,0.20,completed
+O100725,2025-09-20,C0091,North,Electronics,Webcam,3,64.00,,completed
+O100859,2025-09-20,C0146,North ,Electronics,Keyboard,1,49.50,0.05,completed
+O101255,2025-09-20,C0144,South,Home,Blender,1,79.00,,completed
+O100127,2025-09-21,C0286,NORTH,Outdoor,Backpack,3,59.00,0.05,completed
+O100230,2025-09-21,C0144,South,Electronics,Monitor,1,219.00,0.15,completed
+O100623,2025-09-21,C0007,South,Office,Desk Organizer,2,27.00,,completed
+O100560,2025-09-22,C0123,North,Office,Pen Set,2,12.00,,completed
+O101154,2025-09-22,C0232,North,Home,Lamp,3,34.00,0.05,completed
+O101472,2025-09-22,C0140,West,Office,Notebook,2,4.50,0.10,completed
+O100159,2025-09-23,C0194,North,Electronics,Monitor,1,219.00,0.05,completed
+O100197,2025-09-23,C0259,North,Electronics,Keyboard,1,49.50,0.10,completed
+O100832,2025-09-23,C0237,East,Office,Notebook,2,4.50,,completed
+O100905,2025-09-23,C0094,south,Electronics,Monitor,4,219.00,0.20,completed
+O100285,2025-09-24,C0029,North,Home,Kettle,3,42.50,0.05,completed
+O101241,2025-09-24,C0140,east,Office,Pen Set,1,12.00,0.20,completed
+O101262,2025-09-25,C0001,east,Electronics,Webcam,2,64.00,0.05,completed
+O101403,2025-09-25,C0134,North,Office,Notebook,1,4.50,,cancelled
+O100031,2025-09-26,C0088,East,Home,Kettle,1,42.50,,completed
+O100309,2025-09-26,C0295,South,Home,Blender,1,79.00,0.10,refunded
+O100818,2025-09-26,C0071,North,Electronics,Headphones,1,89.00,0.15,completed
+O100029,2025-09-27,C0088,West,Electronics,Webcam,1,64.00,0.05,completed
+O100246,2025-09-27,C0128,East,Office,Desk Organizer,1,27.00,,completed
+O100425,2025-09-27,C0042,West,Office,Notebook,1,4.50,,completed
+O100588,2025-09-27,C0217,North,Home,Blender,3,79.00,0.10,completed
+O100681,2025-09-27,C0236,EAST,Electronics,Monitor,1,219.00,0.10,completed
+O101220,2025-09-27,C0237,North,Outdoor,Backpack,1,59.00,0.20,cancelled
+O100603,2025-09-28,C0013,East,Outdoor,Water Bottle,2,18.00,0.10,refunded
+O100876,2025-09-28,C0216,South ,Office,Pen Set,3,12.00,0.15,completed
+O100943,2025-09-28,C0065,East,Electronics,Webcam,1,64.00,,completed
+O100711,2025-09-29,C0192,SOUTH,Home,Lamp,4,34.00,,completed
+O101052,2025-09-29,C0247,South,Outdoor,Backpack,1,59.00,,refunded
+O100337,2025-09-30,C0104,South,Home,Kettle,4,42.50,,completed
+O100808,2025-09-30,C0248,North,Electronics,Keyboard,1,49.50,,completed
+O100020,2025-10-01,C0239,East,Office,Pen Set,5,12.00,0.15,completed
+O100106,2025-10-01,C0140,North,Outdoor,Backpack,5,59.00,0.15,completed
+O100171,2025-10-01,C0017,East,Electronics,Headphones,5,89.00,0.20,completed
+O100195,2025-10-01,C0287,West,Home,Lamp,1,34.00,0.10,completed
+O101012,2025-10-01,C0141,North,Home,Kettle,5,42.50,0.05,refunded
+O101461,2025-10-01,C0275,East,Home,Blender,1,79.00,0.10,completed
+O101099,2025-10-02,C0211,West,Outdoor,Water Bottle,5,18.00,,completed
+O100005,2025-10-03,C0079,West,Office,Desk Organizer,1,27.00,,completed
+O100528,2025-10-03,C0187,North,Outdoor,Tent,2,189.00,,completed
+O101314,2025-10-03,C0293,south,Office,Pen Set,1,12.00,,completed
+O100139,2025-10-05,C0191,East,Office,Desk Organizer,1,27.00,,completed
+O101083,2025-10-05,C0116,north,Office,Notebook,1,4.50,,completed
+O101185,2025-10-05,C0067,West,Office,Notebook,1,4.50,0.20,completed
+O101489,2025-10-05,C0138,west,Electronics,Keyboard,2,49.50,,completed
+O100521,2025-10-06,C0123,North,Electronics,Webcam,2,64.00,0.05,completed
+O100566,2025-10-06,C0256,East,Electronics,Monitor,1,219.00,0.10,completed
+O100814,2025-10-06,C0254,South,Outdoor,Water Bottle,2,18.00,,completed
+O101199,2025-10-06,C0017,West,Electronics,Keyboard,1,49.50,,completed
+O100454,2025-10-07,C0233,North,Home,Lamp,1,34.00,,completed
+O100641,2025-10-07,C0010,west,Home,Lamp,2,34.00,,completed
+O100219,2025-10-09,C0174,East,Office,Notebook,1,4.50,0.15,completed
+O100452,2025-10-09,C0131,East,Electronics,Keyboard,1,49.50,,completed
+O101252,2025-10-09,C0010,West,Office,Notebook,2,4.50,,completed
+O100539,2025-10-10,C0181, East,Office,Notebook,2,4.50,0.15,completed
+O100852,2025-10-10,C0283,West,Home,Lamp,1,34.00,0.15,completed
+O101063,2025-10-10,C0092,West,Electronics,Webcam,3,64.00,0.05,completed
+O100012,2025-10-11,C0268,EAST,Office,Desk Organizer,3,27.00,0.05,completed
+O100730,2025-10-11,C0257,west,Home,Kettle,2,42.50,0.15,completed
+O101279,2025-10-11,C0282,NORTH,Office,Notebook,1,4.50,0.05,completed
+O100472,2025-10-12,C0064,North,Electronics,Keyboard,2,49.50,,completed
+O100584,2025-10-12,C0042,west,Outdoor,Backpack,1,59.00,,completed
+O100976,2025-10-12,C0120,South,Outdoor,Backpack,2,59.00,0.20,completed
+O100056,2025-10-13,C0017,South ,Office,Notebook,5,4.50,,completed
+O100382,2025-10-13,C0012,South,Electronics,Webcam,5,64.00,0.10,completed
+O101256,2025-10-14,C0156,North,Office,Desk Organizer,5,27.00,0.05,refunded
+O101296,2025-10-14,C0219,east,Outdoor,Water Bottle,1,18.00,0.10,completed
+O100842,2025-10-15,C0242,East,Outdoor,Backpack,2,59.00,0.20,completed
+O100902,2025-10-15,C0270,West,Home,Lamp,1,34.00,0.05,completed
+O101224,2025-10-15,C0283,West,Home,Lamp,1,34.00,0.20,completed
+O100865,2025-10-17,C0046,north,Electronics,Monitor,3,219.00,0.20,completed
+O100144,2025-10-18,C0008,north,Outdoor,Tent,1,189.00,0.15,completed
+O100518,2025-10-18,C0042,North,Electronics,Monitor,2,219.00,0.05,completed
+O100844,2025-10-18,C0122,South,Electronics,Keyboard,2,49.50,0.05,completed
+O100055,2025-10-19,C0128,East ,Home,Blender,2,79.00,0.15,completed
+O100594,2025-10-19,C0103,WEST,Outdoor,Tent,4,189.00,0.20,completed
+O100086,2025-10-20,C0286,South,Electronics,Headphones,1,89.00,,completed
+O100349,2025-10-20,C0023,East ,Home,Lamp,1,34.00,0.05,completed
+O100484,2025-10-20,C0108,north,Outdoor,Water Bottle,2,18.00,0.15,completed
+O100884,2025-10-20,C0109, West,Office,Notebook,5,4.50,0.10,cancelled
+O101090,2025-10-20,C0286,North,Outdoor,Water Bottle,1,18.00,0.10,completed
+O101237,2025-10-20,C0074,North,Home,Lamp,4,34.00,,completed
+O101280,2025-10-21,C0017,East,Outdoor,Tent,1,189.00,0.10,completed
+O100160,2025-10-22,C0270,East,Home,Kettle,1,42.50,,completed
+O101164,2025-10-22,C0017,South,Home,Blender,2,79.00,0.15,completed
+O101343,2025-10-22,C0049,South,Home,Blender,2,79.00,0.15,completed
+O100361,2025-10-23,C0066,East,Outdoor,Backpack,1,59.00,,completed
+O101226,2025-10-23,C0230,East,Office,Pen Set,2,12.00,0.15,completed
+O100133,2025-10-24,C0205,South,Electronics,Webcam,3,64.00,,completed
+O101369,2025-10-24,C0119,East,Outdoor,Tent,1,189.00,,completed
+O100493,2025-10-25,C0088,SOUTH,Office,Pen Set,2,12.00,,completed
+O100995,2025-10-25,C0220,South ,Electronics,Headphones,1,89.00,,cancelled
+O101470,2025-10-25,C0003,north,Home,Lamp,1,34.00,,completed
+O100193,2025-10-26,C0088,North,Office,Desk Organizer,1,27.00,0.05,completed
+O100745,2025-10-26,C0124,West,Outdoor,Tent,1,189.00,0.10,completed
+O101140,2025-10-26,C0260,East,Outdoor,Tent,3,189.00,,completed
+O100172,2025-10-27,C0055,North,Home,Kettle,1,42.50,0.05,completed
+O100173,2025-10-27,C0006,East,Electronics,Headphones,2,89.00,,completed
+O100507,2025-10-27,C0169,North,Outdoor,Backpack,1,59.00,0.10,completed
+O100782,2025-10-27,C0125,north,Outdoor,Tent,4,189.00,,refunded
+O100530,2025-10-28,C0287,NORTH,Office,Pen Set,3,12.00,,completed
+O100093,2025-10-30,C0263,North,Electronics,Webcam,1,64.00,,completed
+O100288,2025-10-31,C0290,East,Electronics,Keyboard,1,49.50,0.20,completed
+O101143,2025-10-31,C0028,East,Outdoor,Water Bottle,1,18.00,,completed
+O100199,2025-11-01,C0247,north,Home,Blender,5,79.00,0.10,refunded
+O100220,2025-11-02,C0129,North,Office,Pen Set,1,12.00,,completed
+O100632,2025-11-02,C0090,North,Home,Lamp,2,34.00,0.10,cancelled
+O100649,2025-11-02,C0084,West,Electronics,Webcam,1,64.00,0.10,completed
+O101017,2025-11-02,C0147,West ,Office,Pen Set,4,12.00,,completed
+O100738,2025-11-03,C0239,NORTH,Home,Lamp,1,34.00,0.20,completed
+O101365,2025-11-03,C0116,WEST,Office,Pen Set,1,12.00,0.20,completed
+O100616,2025-11-04,C0186,West,Outdoor,Water Bottle,3,18.00,,completed
+O101038,2025-11-04,C0272,South,Electronics,Monitor,3,219.00,0.20,completed
+O100662,2025-11-05,C0084,East,Electronics,Keyboard,1,49.50,0.10,completed
+O101092,2025-11-05,C0028,West,Outdoor,Backpack,2,59.00,0.10,completed
+O101212,2025-11-05,C0243,East,Outdoor,Tent,3,189.00,0.05,completed
+O100463,2025-11-06,C0201,east,Office,Pen Set,1,12.00,0.10,completed
+O101239,2025-11-06,C0123,North,Home,Blender,2,79.00,0.15,completed
+O100587,2025-11-07,C0214,North,Office,Pen Set,1,12.00,,completed
+O100494,2025-11-08,C0123,North ,Office,Desk Organizer,1,27.00,0.05,completed
+O101384,2025-11-08,C0088,North,Outdoor,Tent,2,189.00,0.20,completed
+O100011,2025-11-09,C0246,North,Electronics,Keyboard,1,49.50,0.05,completed
+O100298,2025-11-09,C0088,NORTH,Outdoor,Tent,2,189.00,,completed
+O100058,2025-11-10,C0108, North,Office,Notebook,2,4.50,,completed
+O101026,2025-11-10,C0109,East,Home,Lamp,2,34.00,,completed
+O101117,2025-11-10,C0121,South,Electronics,Monitor,1,219.00,0.15,completed
+O101367,2025-11-10,C0070, East,Outdoor,Water Bottle,1,18.00,0.20,refunded
+O101416,2025-11-10,C0058,South,Home,Kettle,3,42.50,,completed
+O101476,2025-11-10,C0156, East,Electronics,Webcam,1,64.00,,completed
+O100261,2025-11-11,C0194,North,Home,Blender,2,79.00,,completed
+O100569,2025-11-11,C0014,North,Home,Kettle,1,42.50,,cancelled
+O100654,2025-11-11,C0242,West,Electronics,Headphones,4,89.00,0.10,completed
+O100991,2025-11-11,C0185,North,Office,Notebook,3,4.50,0.05,completed
+O100697,2025-11-12,C0123,east,Electronics,Headphones,1,89.00,,completed
+O101131,2025-11-12,C0255,North,Electronics,Keyboard,5,49.50,,completed
+O100116,2025-11-13,C0059,East,Outdoor,Backpack,1,59.00,0.10,completed
+O100332,2025-11-13,C0146,North,Home,Blender,1,79.00,0.15,completed
+O100746,2025-11-13,C0258,North,Office,Notebook,2,4.50,0.05,completed
+O100070,2025-11-14,C0001, South,Electronics,Keyboard,3,49.50,0.20,refunded
+O100148,2025-11-14,C0271,North,Home,Blender,1,79.00,,completed
+O100606,2025-11-14,C0045, North,Electronics,Monitor,1,219.00,,completed
+O100680,2025-11-14,C0295,SOUTH,Outdoor,Water Bottle,1,18.00,0.10,completed
+O100791,2025-11-14,C0231,South,Outdoor,Water Bottle,1,18.00,0.05,completed
+O101400,2025-11-15,C0203,East,Outdoor,Water Bottle,1,18.00,0.15,cancelled
+O100076,2025-11-17,C0012,South,Office,Notebook,2,4.50,0.10,completed
+O100372,2025-11-17,C0163,WEST,Office,Notebook,1,4.50,0.10,completed
+O100799,2025-11-17,C0240,SOUTH,Office,Notebook,1,4.50,0.15,completed
+O100933,2025-11-17,C0065,East,Outdoor,Tent,3,189.00,0.20,completed
+O101064,2025-11-17,C0042, East,Office,Desk Organizer,1,27.00,,completed
+O100787,2025-11-18,C0150,North,Home,Blender,1,79.00,0.10,completed
+O101225,2025-11-18,C0171,West,Outdoor,Backpack,1,59.00,0.20,completed
+O101289,2025-11-18,C0035,North,Electronics,Headphones,4,89.00,,completed
+O101306,2025-11-18,C0201,East ,Home,Blender,1,79.00,0.20,completed
+O101195,2025-11-19,C0173,NORTH,Office,Pen Set,4,12.00,0.10,completed
+O100078,2025-11-20,C0174,West,Outdoor,Water Bottle,4,18.00,0.05,completed
+O100203,2025-11-20,C0223,North,Home,Blender,2,79.00,0.05,completed
+O100385,2025-11-20,C0244,East,Office,Desk Organizer,1,27.00,,completed
+O101181,2025-11-20,C0238,North,Outdoor,Water Bottle,2,18.00,0.05,completed
+O101268,2025-11-20,C0016,East,Electronics,Keyboard,2,49.50,0.10,completed
+O101331,2025-11-20,C0017,East,Home,Lamp,2,34.00,0.05,completed
+O100354,2025-11-21,C0265,West,Electronics,Monitor,1,219.00,,completed
+O100522,2025-11-21,C0043,South,Home,Lamp,1,34.00,0.10,completed
+O100761,2025-11-21,C0046,South,Outdoor,Backpack,4,59.00,0.20,completed
+O101264,2025-11-21,C0133,North,Outdoor,Backpack,1,59.00,0.10,completed
+O101498,2025-11-21,C0231,East,Office,Pen Set,2,12.00,0.15,completed
+O100646,2025-11-22,C0214,West,Outdoor,Water Bottle,1,18.00,0.05,completed
+O101271,2025-11-22,C0268,NORTH,Office,Desk Organizer,1,27.00,0.15,completed
+O100348,2025-11-23,C0057,east,Electronics,Webcam,3,64.00,0.10,completed
+O100381,2025-11-23,C0137,East,Outdoor,Tent,4,189.00,,completed
+O100538,2025-11-23,C0165,West,Office,Notebook,2,4.50,0.10,completed
+O100688,2025-11-23,C0088,NORTH,Outdoor,Tent,2,189.00,0.20,completed
+O100885,2025-11-23,C0145,South ,Office,Desk Organizer,1,27.00,0.20,completed
+O100040,2025-11-25,C0195,north,Office,Desk Organizer,5,27.00,,completed
+O101050,2025-11-25,C0083,South,Outdoor,Backpack,1,59.00,0.20,completed
+O101473,2025-11-25,C0297,North,Electronics,Monitor,1,219.00,0.05,completed
+O100586,2025-11-26,C0037,East,Home,Lamp,2,34.00,0.15,completed
+O100836,2025-11-26,C0032,South,Home,Lamp,5,34.00,,cancelled
+O101274,2025-11-26,C0042,South,Office,Desk Organizer,1,27.00,,completed
+O100018,2025-11-27,C0088,north,Office,Notebook,5,4.50,,completed
+O101345,2025-11-27,C0084,West,Office,Desk Organizer,2,27.00,,completed
+O100132,2025-11-28,C0131,north,Office,Notebook,3,4.50,0.15,completed
+O101049,2025-11-29,C0227,EAST,Outdoor,Water Bottle,2,18.00,,completed
+O101129,2025-11-29,C0042,EAST,Home,Lamp,1,34.00,0.15,cancelled
+O101340,2025-11-29,C0068,East,Outdoor,Water Bottle,1,18.00,,completed
+O100049,2025-11-30,C0038,South,Home,Lamp,3,34.00,0.20,completed
+O101360,2025-11-30,C0128,East,Home,Lamp,1,34.00,0.20,refunded
+O100042,2025-12-01,C0086,North,Outdoor,Tent,1,189.00,0.20,completed
+O100165,2025-12-01,C0092,North,Office,Pen Set,1,12.00,0.15,completed
+O100476,2025-12-01,C0209,West,Home,Kettle,1,42.50,,refunded
+O100728,2025-12-01,C0199,East,Home,Lamp,1,34.00,0.05,completed
+O101182,2025-12-01,C0075,South,Office,Notebook,2,4.50,0.20,refunded
+O101258,2025-12-01,C0005,East,Home,Lamp,1,34.00,,completed
+O101260,2025-12-01,C0232,North,Office,Notebook,1,4.50,0.10,completed
+O101474,2025-12-01,C0065,South,Office,Pen Set,2,12.00,,completed
+O100201,2025-12-02,C0091,North,Office,Notebook,3,4.50,,completed
+O101037,2025-12-02,C0232,North,Office,Notebook,1,4.50,0.20,completed
+O100610,2025-12-03,C0257,North,Electronics,Keyboard,4,49.50,0.10,completed
+O101272,2025-12-03,C0288,north,Outdoor,Water Bottle,2,18.00,0.20,completed
+O101291,2025-12-03,C0105,west,Electronics,Keyboard,1,49.50,,completed
+O100509,2025-12-04,C0181,West,Electronics,Headphones,1,89.00,0.15,completed
+O100921,2025-12-04,C0169,West,Electronics,Monitor,3,219.00,0.05,completed
+O101127,2025-12-05,C0271,South,Outdoor,Tent,4,189.00,0.20,completed
+O101128,2025-12-05,C0097,East,Outdoor,Water Bottle,1,18.00,0.15,completed
+O100234,2025-12-06,C0053,West,Outdoor,Tent,1,189.00,,cancelled
+O100565,2025-12-06,C0153,East,Electronics,Webcam,3,64.00,0.10,completed
+O101319,2025-12-06,C0150,West,Office,Notebook,1,4.50,0.15,completed
+O100088,2025-12-07,C0050,East,Office,Pen Set,1,12.00,0.05,completed
+O100259,2025-12-07,C0251,East,Outdoor,Tent,1,189.00,0.20,refunded
+O100473,2025-12-08,C0080,East,Electronics,Headphones,2,89.00,,completed
+O100552,2025-12-08,C0120,North,Home,Kettle,1,42.50,0.05,completed
+O100719,2025-12-08,C0147,North,Office,Notebook,1,4.50,0.20,completed
+O101073,2025-12-08,C0097, South,Outdoor,Tent,1,189.00,0.15,completed
+O101219,2025-12-08,C0028,North ,Office,Notebook,4,4.50,0.05,completed
+O101358,2025-12-08,C0060,South,Office,Notebook,4,4.50,0.10,completed
+O100041,2025-12-09,C0131,West,Electronics,Headphones,3,89.00,0.10,refunded
+O100880,2025-12-09,C0131,East,Office,Desk Organizer,2,27.00,,completed
+O101000,2025-12-09,C0260,South,Home,Kettle,5,42.50,,completed
+O101327,2025-12-09,C0043,West ,Electronics,Monitor,2,219.00,0.20,completed
+O100280,2025-12-10,C0026,West,Electronics,Webcam,1,64.00,0.05,cancelled
+O100541,2025-12-10,C0141,NORTH,Electronics,Webcam,2,64.00,0.10,refunded
+O101210,2025-12-10,C0059,South,Office,Pen Set,1,12.00,0.15,completed
+O100580,2025-12-11,C0100,East,Outdoor,Tent,2,189.00,0.15,completed
+O100915,2025-12-11,C0125,West ,Home,Blender,1,79.00,0.20,completed
+O100870,2025-12-12,C0039, East,Home,Lamp,1,34.00,0.05,cancelled
+O101490,2025-12-12,C0128,North,Office,Pen Set,5,12.00,,completed
+O100224,2025-12-13,C0023, West,Office,Notebook,5,4.50,0.15,completed
+O100753,2025-12-13,C0091,West,Outdoor,Backpack,3,59.00,0.15,completed
+O100886,2025-12-13,C0003,South ,Home,Kettle,1,42.50,0.10,completed
+O100960,2025-12-13,C0038,North,Outdoor,Water Bottle,1,18.00,0.15,completed
+O100974,2025-12-13,C0017,West,Office,Pen Set,5,12.00,0.15,completed
+O101107,2025-12-14,C0055,West,Office,Pen Set,2,12.00,0.05,refunded
+O101187,2025-12-14,C0212,East,Office,Pen Set,2,12.00,0.10,refunded
+O100204,2025-12-15,C0113,East,Home,Blender,3,79.00,,completed
+O100590,2025-12-16,C0008,East,Home,Kettle,1,42.50,,completed
+O101019,2025-12-16,C0300,South,Office,Notebook,1,4.50,,cancelled
+O101152,2025-12-16,C0278,West,Outdoor,Tent,3,189.00,0.10,completed
+O100184,2025-12-17,C0088,South,Office,Notebook,1,4.50,0.15,completed
+O100328,2025-12-17,C0168,East ,Office,Pen Set,1,12.00,0.15,completed
+O100457,2025-12-17,C0288,North,Electronics,Webcam,4,64.00,0.15,completed
+O100030,2025-12-18,C0261,West,Office,Pen Set,2,12.00,0.10,completed
+O101079,2025-12-18,C0092,North,Office,Pen Set,1,12.00,,completed
+O100993,2025-12-19,C0135,North,Outdoor,Water Bottle,2,18.00,0.15,completed
+O101406,2025-12-19,C0123,South,Outdoor,Tent,1,189.00,0.15,completed
+O100334,2025-12-20,C0183,West,Office,Pen Set,1,12.00,0.05,completed
+O101292,2025-12-20,C0067,South,Office,Pen Set,3,12.00,,completed
+O101366,2025-12-20,C0273,SOUTH,Home,Kettle,1,42.50,0.15,completed
+O100212,2025-12-21,C0012,West,Home,Lamp,1,34.00,0.20,completed
+O100953,2025-12-21,C0131,South,Electronics,Keyboard,2,49.50,0.10,completed
+O101368,2025-12-22,C0099,North,Electronics,Keyboard,3,49.50,0.20,completed
+O100017,2025-12-23,C0082,East,Home,Blender,3,79.00,0.05,completed
+O100873,2025-12-23,C0076,East,Electronics,Webcam,1,64.00,0.05,refunded
+O100735,2025-12-24,C0077,West,Electronics,Keyboard,4,49.50,0.05,completed
+O100872,2025-12-24,C0045,north,Outdoor,Backpack,3,59.00,0.10,completed
+O100772,2025-12-25,C0228,West ,Outdoor,Tent,1,189.00,0.10,completed
+O100786,2025-12-25,C0046,North,Home,Kettle,2,42.50,,completed
+O100945,2025-12-25,C0017, West,Home,Kettle,1,42.50,0.10,completed
+O101045,2025-12-25,C0093,East,Outdoor,Tent,1,189.00,,completed
+O100208,2025-12-26,C0237,North,Office,Notebook,1,4.50,0.05,completed
+O100428,2025-12-26,C0017,East,Electronics,Headphones,4,89.00,,completed
+O100371,2025-12-27,C0189,East,Home,Kettle,3,42.50,0.15,completed
+O101209,2025-12-29,C0239,East,Outdoor,Water Bottle,4,18.00,,completed
+O100411,2025-12-30,C0273,West,Electronics,Headphones,2,89.00,,completed
+O101301,2025-12-30,C0042,West,Outdoor,Tent,3,189.00,,refunded
+O100000,2025-12-31,C0023, East,Office,Notebook,1,4.50,,completed
+O100389,2025-12-31,C0129,East,Home,Kettle,3,42.50,,refunded
+O100892,2025-12-31,C0106,West,Office,Desk Organizer,5,27.00,0.05,completed
+O101458,2025-12-31,C0234,South,Office,Desk Organizer,1,27.00,0.20,completed
